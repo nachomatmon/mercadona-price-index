@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-11-28T16:34:56+01:00",
+  "captured_at": "2026-11-29T16:37:07+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -658,94 +658,102 @@
       "week": -0.3571,
       "monthly": -0.2581,
       "annual": 0.081
+    },
+    {
+      "date": "2026-11-29T16:35:37+01:00",
+      "index": 100.0793,
+      "products": 3995,
+      "week": -0.3557,
+      "monthly": -0.2598,
+      "annual": 0.0793
     }
   ],
   "movers": [
     {
-      "name": "Zumo de naranja recién exprimido Hacendado",
-      "category": "Naranja",
-      "old_price": 2.75,
-      "new_price": 1.95,
-      "change": -29.09090909090909
+      "name": "Yuca",
+      "category": "Verdura",
+      "old_price": 2.01,
+      "new_price": 2.11,
+      "change": 4.975124378109452
     },
     {
-      "name": "Zumo de naranja recién exprimido Hacendado",
-      "category": "Naranja",
-      "old_price": 3.95,
-      "new_price": 2.95,
-      "change": -25.31645569620253
-    },
-    {
-      "name": "Zumo de naranja recién exprimido Hacendado",
-      "category": "Naranja",
-      "old_price": 5.95,
-      "new_price": 4.95,
-      "change": -16.806722689075627
-    },
-    {
-      "name": "Sardina sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 6.0,
-      "new_price": 5.0,
-      "change": -16.666666666666664
-    },
-    {
-      "name": "Sardina sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 2.4,
-      "new_price": 2.0,
-      "change": -16.666666666666664
-    },
-    {
-      "name": "Boquerón limpio sin cabeza",
-      "category": "Pescado fresco",
-      "old_price": 3.45,
-      "new_price": 3.9,
-      "change": 13.043478260869556
-    },
-    {
-      "name": "Boquerón sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 3.0,
-      "new_price": 3.38,
-      "change": 12.666666666666671
-    },
-    {
-      "name": "Boquerón limpio sin espina",
-      "category": "Pescado fresco",
-      "old_price": 4.0,
-      "new_price": 4.4,
-      "change": 10.000000000000009
-    },
-    {
-      "name": "Granada",
+      "name": "Papaya",
       "category": "Fruta",
-      "old_price": 1.26,
-      "new_price": 1.14,
-      "change": -9.523809523809534
+      "old_price": 3.2,
+      "new_price": 3.05,
+      "change": -4.687500000000011
+    },
+    {
+      "name": "Plátano macho",
+      "category": "Fruta",
+      "old_price": 0.81,
+      "new_price": 0.84,
+      "change": 3.703703703703698
     },
     {
       "name": "Piña",
       "category": "Fruta",
-      "old_price": 4.05,
-      "new_price": 3.86,
-      "change": -4.691358024691361
+      "old_price": 3.86,
+      "new_price": 3.74,
+      "change": -3.1088082901554293
     },
     {
-      "name": "Manzana Golden",
-      "category": "Fruta",
-      "old_price": 0.44,
-      "new_price": 0.42,
-      "change": -4.545454545454552
+      "name": "Rama de Tomates",
+      "category": "Verdura",
+      "old_price": 1.86,
+      "new_price": 1.81,
+      "change": -2.6881720430107503
     },
     {
-      "name": "Naranja de mesa",
+      "name": "Granada",
       "category": "Fruta",
-      "old_price": 0.58,
-      "new_price": 0.6,
-      "change": 3.4482758620689724
+      "old_price": 1.14,
+      "new_price": 1.17,
+      "change": 2.6315789473684292
+    },
+    {
+      "name": "Calabacín verde",
+      "category": "Verdura",
+      "old_price": 0.76,
+      "new_price": 0.74,
+      "change": -2.631578947368418
+    },
+    {
+      "name": "Tomate rosa",
+      "category": "Verdura",
+      "old_price": 1.6,
+      "new_price": 1.56,
+      "change": -2.500000000000002
+    },
+    {
+      "name": "Col lombarda",
+      "category": "Verdura",
+      "old_price": 1.86,
+      "new_price": 1.82,
+      "change": -2.1505376344086002
+    },
+    {
+      "name": "Batata",
+      "category": "Verdura",
+      "old_price": 0.99,
+      "new_price": 0.97,
+      "change": -2.020202020202022
+    },
+    {
+      "name": "Medio melón piel de sapo",
+      "category": "Fruta",
+      "old_price": 4.37,
+      "new_price": 4.29,
+      "change": -1.830663615560646
+    },
+    {
+      "name": "Brócoli",
+      "category": "Verdura",
+      "old_price": 1.1,
+      "new_price": 1.12,
+      "change": 1.81818181818183
     }
   ],
   "annual_partial": true,
-  "week": -0.35707660004339914
+  "week": -0.35570234712575655
 }
