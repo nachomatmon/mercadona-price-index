@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-11-29T16:37:07+01:00",
+  "captured_at": "2026-11-30T20:18:05+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -666,94 +666,102 @@
       "week": -0.3557,
       "monthly": -0.2598,
       "annual": 0.0793
+    },
+    {
+      "date": "2026-11-30T20:16:36+01:00",
+      "index": 100.1273,
+      "products": 3992,
+      "week": -0.2462,
+      "monthly": -0.2246,
+      "annual": 0.1273
     }
   ],
   "movers": [
     {
-      "name": "Yuca",
-      "category": "Verdura",
-      "old_price": 2.01,
-      "new_price": 2.11,
-      "change": 4.975124378109452
+      "name": "Cerveza especial San Miguel",
+      "category": "Cerveza",
+      "old_price": 4.8,
+      "new_price": 7.2,
+      "change": 50.0
     },
     {
-      "name": "Papaya",
-      "category": "Fruta",
-      "old_price": 3.2,
-      "new_price": 3.05,
-      "change": -4.687500000000011
+      "name": "Mousse de carne y pescado Gourmet Gold gato adulto Purina",
+      "category": "Gato",
+      "old_price": 2.5,
+      "new_price": 3.35,
+      "change": 34.00000000000001
     },
     {
-      "name": "Plátano macho",
-      "category": "Fruta",
-      "old_price": 0.81,
-      "new_price": 0.84,
-      "change": 3.703703703703698
-    },
-    {
-      "name": "Piña",
-      "category": "Fruta",
-      "old_price": 3.86,
-      "new_price": 3.74,
-      "change": -3.1088082901554293
-    },
-    {
-      "name": "Rama de Tomates",
-      "category": "Verdura",
-      "old_price": 1.86,
-      "new_price": 1.81,
-      "change": -2.6881720430107503
-    },
-    {
-      "name": "Granada",
-      "category": "Fruta",
-      "old_price": 1.14,
-      "new_price": 1.17,
-      "change": 2.6315789473684292
-    },
-    {
-      "name": "Calabacín verde",
-      "category": "Verdura",
-      "old_price": 0.76,
-      "new_price": 0.74,
-      "change": -2.631578947368418
-    },
-    {
-      "name": "Tomate rosa",
-      "category": "Verdura",
-      "old_price": 1.6,
-      "new_price": 1.56,
-      "change": -2.500000000000002
-    },
-    {
-      "name": "Col lombarda",
-      "category": "Verdura",
-      "old_price": 1.86,
-      "new_price": 1.82,
-      "change": -2.1505376344086002
-    },
-    {
-      "name": "Batata",
-      "category": "Verdura",
-      "old_price": 0.99,
-      "new_price": 0.97,
-      "change": -2.020202020202022
-    },
-    {
-      "name": "Medio melón piel de sapo",
-      "category": "Fruta",
-      "old_price": 4.37,
-      "new_price": 4.29,
-      "change": -1.830663615560646
+      "name": "Barritas de avena y chocolate negro Crunchy Nature Valley",
+      "category": "Cereales",
+      "old_price": 1.95,
+      "new_price": 2.6,
+      "change": 33.33333333333335
     },
     {
       "name": "Brócoli",
       "category": "Verdura",
-      "old_price": 1.1,
-      "new_price": 1.12,
-      "change": 1.81818181818183
+      "old_price": 1.12,
+      "new_price": 1.46,
+      "change": 30.35714285714284
+    },
+    {
+      "name": "Barritas de barquillo Huesitos bañadas de chocolate con leche",
+      "category": "Chocolate",
+      "old_price": 1.95,
+      "new_price": 2.5,
+      "change": 28.205128205128215
+    },
+    {
+      "name": "Champú anticaspa Citric Ultrex cabello graso",
+      "category": "Champú",
+      "old_price": 2.0,
+      "new_price": 2.5,
+      "change": 25.0
+    },
+    {
+      "name": "Champú anticaspa Menthol Ultrex todo tipo de cabello",
+      "category": "Champú",
+      "old_price": 2.0,
+      "new_price": 2.5,
+      "change": 25.0
+    },
+    {
+      "name": "Champú y acondicionador anticaspa Classic 2 en 1 Ultrex todo tipo de cabello",
+      "category": "Champú",
+      "old_price": 2.0,
+      "new_price": 2.5,
+      "change": 25.0
+    },
+    {
+      "name": "Café molido mezcla Marcilla gran aroma",
+      "category": "Café molido y en grano",
+      "old_price": 4.45,
+      "new_price": 3.5,
+      "change": -21.34831460674158
+    },
+    {
+      "name": "Café molido natural Marcilla gran aroma",
+      "category": "Café molido y en grano",
+      "old_price": 4.45,
+      "new_price": 3.5,
+      "change": -21.34831460674158
+    },
+    {
+      "name": "Bebida Florida Sunny Delight",
+      "category": "Refresco de té y sin gas",
+      "old_price": 1.65,
+      "new_price": 1.99,
+      "change": 20.606060606060606
+    },
+    {
+      "name": "Leche de continuación en polvo 2 Nativa Nestlé",
+      "category": "Alimentación infantil",
+      "old_price": 10.75,
+      "new_price": 12.95,
+      "change": 20.46511627906975
     }
   ],
   "annual_partial": true,
-  "week": -0.35570234712575655
+  "week": -0.246244091416159
 }
