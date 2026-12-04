@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-03T08:27:02+01:00",
+  "captured_at": "2026-12-04T15:54:30+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -690,94 +690,102 @@
       "week": -0.1229,
       "monthly": -0.0922,
       "annual": 0.0414
+    },
+    {
+      "date": "2026-12-04T15:53:07+01:00",
+      "index": 99.9696,
+      "products": 3993,
+      "week": -0.1585,
+      "monthly": -0.1622,
+      "annual": -0.0304
     }
   ],
   "movers": [
     {
-      "name": "Tomates cherry pera kumato",
+      "name": "Cerveza especial San Miguel",
+      "category": "Cerveza",
+      "old_price": 9.0,
+      "new_price": 5.64,
+      "change": -37.33333333333334
+    },
+    {
+      "name": "Tónica Zero Schweppes",
+      "category": "Tónica y bitter",
+      "old_price": 7.68,
+      "new_price": 5.6,
+      "change": -27.083333333333336
+    },
+    {
+      "name": "Tónica original Schweppes",
+      "category": "Tónica y bitter",
+      "old_price": 7.68,
+      "new_price": 5.6,
+      "change": -27.083333333333336
+    },
+    {
+      "name": "Bebida energética Vice Guava Monster Energy Ultra zero azúcar",
+      "category": "Isotónico y energético",
+      "old_price": 1.89,
+      "new_price": 1.49,
+      "change": -21.164021164021165
+    },
+    {
+      "name": "Patatas",
       "category": "Verdura",
-      "old_price": 1.7,
-      "new_price": 1.0,
-      "change": -41.17647058823529
+      "old_price": 5.3,
+      "new_price": 4.3,
+      "change": -18.867924528301884
     },
     {
-      "name": "Dentífrico Blanqueante Sensodyne",
-      "category": "Higiene bucal",
-      "old_price": 2.95,
-      "new_price": 3.95,
-      "change": 33.89830508474576
-    },
-    {
-      "name": "Berenjena",
-      "category": "Verdura",
-      "old_price": 0.81,
-      "new_price": 0.59,
-      "change": -27.160493827160504
-    },
-    {
-      "name": "Dentífrico Repair & Protect Sensodyne",
-      "category": "Higiene bucal",
+      "name": "Cacao en polvo a la taza Valor",
+      "category": "Cacao soluble y chocolate a la taza",
       "old_price": 3.95,
-      "new_price": 4.95,
-      "change": 25.31645569620253
+      "new_price": 3.5,
+      "change": -11.392405063291145
     },
     {
-      "name": "Espuma cabello rizos definidos Pantene fijación 5",
-      "category": "Fijación cabello",
-      "old_price": 5.0,
-      "new_price": 3.8,
-      "change": -24.0
+      "name": "Patatas",
+      "category": "Verdura",
+      "old_price": 4.65,
+      "new_price": 4.2,
+      "change": -9.677419354838712
     },
     {
-      "name": "Laca cabello ultra fuerte Pantene fijación 5",
-      "category": "Fijación cabello",
-      "old_price": 5.1,
-      "new_price": 3.9,
-      "change": -23.529411764705877
+      "name": "Tomate pera",
+      "category": "Verdura",
+      "old_price": 0.31,
+      "new_price": 0.28,
+      "change": -9.677419354838701
     },
     {
-      "name": "Calendario de Adviento Navidad Hacendado con chocolatinas de chocolate con leche",
-      "category": "Chocolate",
-      "old_price": 1.75,
-      "new_price": 1.4,
-      "change": -20.000000000000007
+      "name": "Tomate rosa",
+      "category": "Verdura",
+      "old_price": 1.46,
+      "new_price": 1.6,
+      "change": 9.589041095890426
     },
     {
-      "name": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
-      "category": "Bollería de horno",
-      "old_price": 1.25,
-      "new_price": 1.0,
-      "change": -19.999999999999996
+      "name": "Tomates pera",
+      "category": "Verdura",
+      "old_price": 2.62,
+      "new_price": 2.39,
+      "change": -8.778625954198471
     },
     {
-      "name": "Boquerón limpio sin cabeza",
-      "category": "Pescado fresco",
-      "old_price": 2.55,
-      "new_price": 3.0,
-      "change": 17.647058823529417
+      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
+      "category": "Refresco de cola",
+      "old_price": 11.64,
+      "new_price": 10.8,
+      "change": -7.216494845360821
     },
     {
-      "name": "Boquerón sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 2.25,
-      "new_price": 2.63,
-      "change": 16.888888888888886
-    },
-    {
-      "name": "Sardina sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 6.0,
-      "new_price": 5.0,
-      "change": -16.666666666666664
-    },
-    {
-      "name": "Sardina sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 2.4,
-      "new_price": 2.0,
-      "change": -16.666666666666664
+      "name": "Banana",
+      "category": "Fruta",
+      "old_price": 0.28,
+      "new_price": 0.26,
+      "change": -7.142857142857151
     }
   ],
   "annual_partial": true,
-  "week": -0.12293053117217312
+  "week": -0.1585109408255505
 }
