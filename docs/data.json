@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-06T16:42:33+01:00",
+  "captured_at": "2026-12-07T20:40:02+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -714,94 +714,102 @@
       "week": -0.1746,
       "monthly": -0.2048,
       "annual": -0.0756
+    },
+    {
+      "date": "2026-12-07T20:38:31+01:00",
+      "index": 99.8885,
+      "products": 3991,
+      "week": -0.2292,
+      "monthly": -0.2292,
+      "annual": -0.1115
     }
   ],
   "movers": [
     {
-      "name": "Pimiento verde freír",
-      "category": "Verdura",
-      "old_price": 0.25,
-      "new_price": 0.28,
-      "change": 12.00000000000001
+      "name": "Queso untar light Philadelphia",
+      "category": "Queso untable, fresco y especialidades",
+      "old_price": 1.95,
+      "new_price": 2.9,
+      "change": 48.71794871794872
     },
     {
-      "name": "Kiwi verde",
+      "name": "Queso untar original Philadelphia",
+      "category": "Queso untable, fresco y especialidades",
+      "old_price": 1.95,
+      "new_price": 2.9,
+      "change": 48.71794871794872
+    },
+    {
+      "name": "Pan tostado fino con sésamo y sal marina Delicate Crisp Wasa",
+      "category": "Pan tostado y rallado",
+      "old_price": 1.4,
+      "new_price": 1.8,
+      "change": 28.57142857142858
+    },
+    {
+      "name": "Barritas con proteínas sabor coco y chocolate Enervit Sport",
+      "category": "Fitoterapia",
+      "old_price": 2.95,
+      "new_price": 3.6,
+      "change": 22.033898305084733
+    },
+    {
+      "name": "Uva roja sin semillas",
       "category": "Fruta",
-      "old_price": 0.34,
-      "new_price": 0.3,
-      "change": -11.764705882352954
+      "old_price": 2.76,
+      "new_price": 3.36,
+      "change": 21.739130434782616
     },
     {
-      "name": "Col lombarda",
-      "category": "Verdura",
-      "old_price": 1.78,
-      "new_price": 1.94,
-      "change": 8.98876404494382
+      "name": "Café con leche en cápsula Dolce Gusto",
+      "category": "Café cápsula y monodosis",
+      "old_price": 4.95,
+      "new_price": 3.95,
+      "change": -20.2020202020202
     },
     {
-      "name": "Pera Limonera",
-      "category": "Fruta",
-      "old_price": 0.64,
-      "new_price": 0.59,
-      "change": -7.812500000000011
+      "name": "Café en cápsula cortado Dolce Gusto",
+      "category": "Café cápsula y monodosis",
+      "old_price": 4.95,
+      "new_price": 3.95,
+      "change": -20.2020202020202
     },
     {
-      "name": "Manzana Granny Smith",
-      "category": "Fruta",
-      "old_price": 0.4,
-      "new_price": 0.43,
-      "change": 7.499999999999996
+      "name": "Café en cápsula descafeinado espresso intenso Dolce Gusto",
+      "category": "Café cápsula y monodosis",
+      "old_price": 4.95,
+      "new_price": 3.95,
+      "change": -20.2020202020202
     },
     {
-      "name": "Tomate pera",
-      "category": "Verdura",
-      "old_price": 0.28,
-      "new_price": 0.26,
-      "change": -7.142857142857151
+      "name": "Café en cápsula espresso intenso Dolce Gusto",
+      "category": "Café cápsula y monodosis",
+      "old_price": 4.95,
+      "new_price": 3.95,
+      "change": -20.2020202020202
     },
     {
-      "name": "Calabacín verde",
-      "category": "Verdura",
-      "old_price": 0.72,
-      "new_price": 0.76,
-      "change": 5.555555555555558
+      "name": "Café en cápsula ristretto napoli Dolce Gusto",
+      "category": "Café cápsula y monodosis",
+      "old_price": 4.95,
+      "new_price": 3.95,
+      "change": -20.2020202020202
     },
     {
-      "name": "Berenjena",
-      "category": "Verdura",
-      "old_price": 0.62,
-      "new_price": 0.59,
-      "change": -4.838709677419361
+      "name": "Papilla 8 cereales con galleta María Nestlé +6 meses",
+      "category": "Alimentación infantil",
+      "old_price": 4.5,
+      "new_price": 5.25,
+      "change": 16.666666666666675
     },
     {
-      "name": "Melón piel de sapo",
-      "category": "Fruta",
-      "old_price": 7.72,
-      "new_price": 7.35,
-      "change": -4.792746113989644
-    },
-    {
-      "name": "Pera Conferencia",
-      "category": "Fruta",
-      "old_price": 0.47,
-      "new_price": 0.49,
-      "change": 4.255319148936176
-    },
-    {
-      "name": "Naranja de mesa",
-      "category": "Fruta",
-      "old_price": 0.57,
-      "new_price": 0.55,
-      "change": -3.50877192982455
-    },
-    {
-      "name": "Plátano macho",
-      "category": "Fruta",
-      "old_price": 0.93,
-      "new_price": 0.9,
-      "change": -3.2258064516129115
+      "name": "Papilla 8 cereales con miel Nestlé +6 meses",
+      "category": "Alimentación infantil",
+      "old_price": 4.5,
+      "new_price": 5.25,
+      "change": 16.666666666666675
     }
   ],
   "annual_partial": true,
-  "week": -0.17460410348267885
+  "week": -0.2292067439749843
 }
