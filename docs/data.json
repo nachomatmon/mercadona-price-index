@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-07T20:40:02+01:00",
+  "captured_at": "2026-12-08T19:32:11+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -722,94 +722,102 @@
       "week": -0.2292,
       "monthly": -0.2292,
       "annual": -0.1115
+    },
+    {
+      "date": "2026-12-08T19:30:42+01:00",
+      "index": 99.8894,
+      "products": 3990,
+      "week": -0.2273,
+      "monthly": -0.2273,
+      "annual": -0.1106
     }
   ],
   "movers": [
     {
-      "name": "Queso untar light Philadelphia",
-      "category": "Queso untable, fresco y especialidades",
-      "old_price": 1.95,
-      "new_price": 2.9,
-      "change": 48.71794871794872
-    },
-    {
-      "name": "Queso untar original Philadelphia",
-      "category": "Queso untable, fresco y especialidades",
-      "old_price": 1.95,
-      "new_price": 2.9,
-      "change": 48.71794871794872
-    },
-    {
-      "name": "Pan tostado fino con sésamo y sal marina Delicate Crisp Wasa",
-      "category": "Pan tostado y rallado",
-      "old_price": 1.4,
-      "new_price": 1.8,
-      "change": 28.57142857142858
-    },
-    {
-      "name": "Barritas con proteínas sabor coco y chocolate Enervit Sport",
-      "category": "Fitoterapia",
-      "old_price": 2.95,
-      "new_price": 3.6,
-      "change": 22.033898305084733
-    },
-    {
-      "name": "Uva roja sin semillas",
+      "name": "Lima",
       "category": "Fruta",
-      "old_price": 2.76,
-      "new_price": 3.36,
-      "change": 21.739130434782616
+      "old_price": 0.34,
+      "new_price": 0.29,
+      "change": -14.705882352941192
     },
     {
-      "name": "Café con leche en cápsula Dolce Gusto",
-      "category": "Café cápsula y monodosis",
-      "old_price": 4.95,
-      "new_price": 3.95,
-      "change": -20.2020202020202
+      "name": "Banana",
+      "category": "Fruta",
+      "old_price": 0.26,
+      "new_price": 0.28,
+      "change": 7.692307692307709
     },
     {
-      "name": "Café en cápsula cortado Dolce Gusto",
-      "category": "Café cápsula y monodosis",
-      "old_price": 4.95,
-      "new_price": 3.95,
-      "change": -20.2020202020202
+      "name": "Tomate pera",
+      "category": "Verdura",
+      "old_price": 0.26,
+      "new_price": 0.28,
+      "change": 7.692307692307709
     },
     {
-      "name": "Café en cápsula descafeinado espresso intenso Dolce Gusto",
-      "category": "Café cápsula y monodosis",
-      "old_price": 4.95,
-      "new_price": 3.95,
-      "change": -20.2020202020202
+      "name": "Pimiento verde freír",
+      "category": "Verdura",
+      "old_price": 0.28,
+      "new_price": 0.3,
+      "change": 7.14285714285714
     },
     {
-      "name": "Café en cápsula espresso intenso Dolce Gusto",
-      "category": "Café cápsula y monodosis",
-      "old_price": 4.95,
-      "new_price": 3.95,
-      "change": -20.2020202020202
+      "name": "Mandarina",
+      "category": "Fruta",
+      "old_price": 0.3,
+      "new_price": 0.32,
+      "change": 6.666666666666665
     },
     {
-      "name": "Café en cápsula ristretto napoli Dolce Gusto",
-      "category": "Café cápsula y monodosis",
-      "old_price": 4.95,
-      "new_price": 3.95,
-      "change": -20.2020202020202
+      "name": "Tomate canario",
+      "category": "Verdura",
+      "old_price": 0.33,
+      "new_price": 0.35,
+      "change": 6.060606060606055
     },
     {
-      "name": "Papilla 8 cereales con galleta María Nestlé +6 meses",
-      "category": "Alimentación infantil",
-      "old_price": 4.5,
-      "new_price": 5.25,
-      "change": 16.666666666666675
+      "name": "Pera Conferencia",
+      "category": "Fruta",
+      "old_price": 0.52,
+      "new_price": 0.49,
+      "change": -5.769230769230771
     },
     {
-      "name": "Papilla 8 cereales con miel Nestlé +6 meses",
-      "category": "Alimentación infantil",
-      "old_price": 4.5,
-      "new_price": 5.25,
-      "change": 16.666666666666675
+      "name": "Alcachofa",
+      "category": "Verdura",
+      "old_price": 0.87,
+      "new_price": 0.92,
+      "change": 5.747126436781613
+    },
+    {
+      "name": "Col lombarda",
+      "category": "Verdura",
+      "old_price": 1.96,
+      "new_price": 2.04,
+      "change": 4.081632653061229
+    },
+    {
+      "name": "Plátano macho",
+      "category": "Fruta",
+      "old_price": 0.87,
+      "new_price": 0.84,
+      "change": -3.4482758620689724
+    },
+    {
+      "name": "Tomate ensalada",
+      "category": "Verdura",
+      "old_price": 0.6,
+      "new_price": 0.58,
+      "change": -3.3333333333333326
+    },
+    {
+      "name": "Yuca",
+      "category": "Verdura",
+      "old_price": 2.21,
+      "new_price": 2.28,
+      "change": 3.1674208144796268
     }
   ],
   "annual_partial": true,
-  "week": -0.2292067439749843
+  "week": -0.2272559824597522
 }
