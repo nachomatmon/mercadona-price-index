@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-08T19:32:11+01:00",
+  "captured_at": "2026-12-09T22:05:25+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -730,94 +730,102 @@
       "week": -0.2273,
       "monthly": -0.2273,
       "annual": -0.1106
+    },
+    {
+      "date": "2026-12-09T22:03:53+01:00",
+      "index": 99.9219,
+      "products": 3989,
+      "week": -0.2027,
+      "monthly": -0.2016,
+      "annual": -0.0781
     }
   ],
   "movers": [
     {
-      "name": "Lima",
-      "category": "Fruta",
-      "old_price": 0.34,
-      "new_price": 0.29,
-      "change": -14.705882352941192
+      "name": "Cuidado hidratante Hydra energetic L'Oréal men expert anti-fatiga 24h",
+      "category": "Afeitado y cuidado para hombre",
+      "old_price": 6.95,
+      "new_price": 8.95,
+      "change": 28.776978417266164
     },
     {
-      "name": "Banana",
-      "category": "Fruta",
-      "old_price": 0.26,
-      "new_price": 0.28,
-      "change": 7.692307692307709
+      "name": "Cerveza tostada Turia",
+      "category": "Cerveza",
+      "old_price": 8.28,
+      "new_price": 10.2,
+      "change": 23.188405797101442
     },
     {
-      "name": "Tomate pera",
-      "category": "Verdura",
-      "old_price": 0.26,
-      "new_price": 0.28,
-      "change": 7.692307692307709
+      "name": "Cerveza tostada Turia",
+      "category": "Cerveza",
+      "old_price": 0.72,
+      "new_price": 0.87,
+      "change": 20.83333333333335
+    },
+    {
+      "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
+      "category": "Platos preparados calientes",
+      "old_price": 3.45,
+      "new_price": 4.1,
+      "change": 18.8405797101449
+    },
+    {
+      "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
+      "category": "Platos preparados calientes",
+      "old_price": 1.4,
+      "new_price": 1.65,
+      "change": 17.85714285714286
+    },
+    {
+      "name": "Kakis",
+      "category": "Fruta",
+      "old_price": 2.15,
+      "new_price": 2.5,
+      "change": 16.279069767441868
+    },
+    {
+      "name": "Kaki",
+      "category": "Fruta",
+      "old_price": 0.65,
+      "new_price": 0.75,
+      "change": 15.384615384615374
+    },
+    {
+      "name": "Helado de vainilla Hacendado",
+      "category": "Helados",
+      "old_price": 2.4,
+      "new_price": 2.05,
+      "change": -14.583333333333337
     },
     {
       "name": "Pimiento verde freír",
       "category": "Verdura",
-      "old_price": 0.28,
-      "new_price": 0.3,
-      "change": 7.14285714285714
-    },
-    {
-      "name": "Mandarina",
-      "category": "Fruta",
       "old_price": 0.3,
-      "new_price": 0.32,
-      "change": 6.666666666666665
+      "new_price": 0.33,
+      "change": 10.000000000000009
     },
     {
-      "name": "Tomate canario",
-      "category": "Verdura",
-      "old_price": 0.33,
-      "new_price": 0.35,
-      "change": 6.060606060606055
+      "name": "Sardina sin limpiar",
+      "category": "Pescado fresco",
+      "old_price": 5.0,
+      "new_price": 4.5,
+      "change": -9.999999999999998
     },
     {
-      "name": "Pera Conferencia",
-      "category": "Fruta",
-      "old_price": 0.52,
-      "new_price": 0.49,
-      "change": -5.769230769230771
+      "name": "Sardina sin limpiar",
+      "category": "Pescado fresco",
+      "old_price": 2.0,
+      "new_price": 1.8,
+      "change": -9.999999999999998
     },
     {
-      "name": "Alcachofa",
-      "category": "Verdura",
-      "old_price": 0.87,
-      "new_price": 0.92,
-      "change": 5.747126436781613
-    },
-    {
-      "name": "Col lombarda",
-      "category": "Verdura",
-      "old_price": 1.96,
-      "new_price": 2.04,
-      "change": 4.081632653061229
-    },
-    {
-      "name": "Plátano macho",
-      "category": "Fruta",
-      "old_price": 0.87,
-      "new_price": 0.84,
-      "change": -3.4482758620689724
-    },
-    {
-      "name": "Tomate ensalada",
-      "category": "Verdura",
-      "old_price": 0.6,
-      "new_price": 0.58,
-      "change": -3.3333333333333326
-    },
-    {
-      "name": "Yuca",
-      "category": "Verdura",
-      "old_price": 2.21,
-      "new_price": 2.28,
-      "change": 3.1674208144796268
+      "name": "Tarta helada sabor nata y chocolate Hacendado",
+      "category": "Helados",
+      "old_price": 2.0,
+      "new_price": 1.8,
+      "change": -9.999999999999998
     }
   ],
   "annual_partial": true,
-  "week": -0.2272559824597522
+  "week": -0.20273869044549997
 }
