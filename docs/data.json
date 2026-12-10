@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-09T22:05:25+01:00",
+  "captured_at": "2026-12-10T23:50:01+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -738,94 +738,102 @@
       "week": -0.2027,
       "monthly": -0.2016,
       "annual": -0.0781
+    },
+    {
+      "date": "2026-12-10T23:48:41+01:00",
+      "index": 99.9235,
+      "products": 3988,
+      "week": -0.0818,
+      "monthly": -0.1734,
+      "annual": -0.0765
     }
   ],
   "movers": [
     {
-      "name": "Cuidado hidratante Hydra energetic L'Oréal men expert anti-fatiga 24h",
-      "category": "Afeitado y cuidado para hombre",
-      "old_price": 6.95,
-      "new_price": 8.95,
-      "change": 28.776978417266164
+      "name": "Sardina sin limpiar",
+      "category": "Pescado fresco",
+      "old_price": 4.5,
+      "new_price": 6.0,
+      "change": 33.33333333333333
     },
     {
-      "name": "Cerveza tostada Turia",
-      "category": "Cerveza",
-      "old_price": 8.28,
-      "new_price": 10.2,
-      "change": 23.188405797101442
+      "name": "Sardina sin limpiar",
+      "category": "Pescado fresco",
+      "old_price": 1.8,
+      "new_price": 2.4,
+      "change": 33.33333333333333
     },
     {
-      "name": "Cerveza tostada Turia",
-      "category": "Cerveza",
-      "old_price": 0.72,
-      "new_price": 0.87,
-      "change": 20.83333333333335
+      "name": "Boquerón limpio sin cabeza",
+      "category": "Pescado fresco",
+      "old_price": 3.0,
+      "new_price": 3.9,
+      "change": 30.000000000000004
     },
     {
-      "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
-      "category": "Platos preparados calientes",
-      "old_price": 3.45,
-      "new_price": 4.1,
-      "change": 18.8405797101449
-    },
-    {
-      "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
-      "category": "Platos preparados calientes",
-      "old_price": 1.4,
-      "new_price": 1.65,
-      "change": 17.85714285714286
-    },
-    {
-      "name": "Kakis",
+      "name": "Banana",
       "category": "Fruta",
-      "old_price": 2.15,
-      "new_price": 2.5,
-      "change": 16.279069767441868
+      "old_price": 0.28,
+      "new_price": 0.2,
+      "change": -28.57142857142857
     },
     {
-      "name": "Kaki",
-      "category": "Fruta",
-      "old_price": 0.65,
-      "new_price": 0.75,
-      "change": 15.384615384615374
+      "name": "Boquerón sin limpiar",
+      "category": "Pescado fresco",
+      "old_price": 2.63,
+      "new_price": 3.38,
+      "change": 28.517110266159705
     },
     {
-      "name": "Helado de vainilla Hacendado",
-      "category": "Helados",
-      "old_price": 2.4,
-      "new_price": 2.05,
-      "change": -14.583333333333337
+      "name": "Jabón de manos Vanilla Noir Deliplus",
+      "category": "Gel y jabón de manos",
+      "old_price": 2.5,
+      "new_price": 1.9,
+      "change": -24.0
     },
     {
-      "name": "Pimiento verde freír",
+      "name": "Boquerón limpio sin espina",
+      "category": "Pescado fresco",
+      "old_price": 3.6,
+      "new_price": 4.4,
+      "change": 22.222222222222232
+    },
+    {
+      "name": "Limpiamáquinas lavavajillas Finish líquido",
+      "category": "Limpieza vajilla",
+      "old_price": 3.75,
+      "new_price": 2.95,
+      "change": -21.333333333333325
+    },
+    {
+      "name": "Espárragos verdes finos",
       "category": "Verdura",
+      "old_price": 4.0,
+      "new_price": 4.55,
+      "change": 13.749999999999996
+    },
+    {
+      "name": "Kiwi verde",
+      "category": "Fruta",
       "old_price": 0.3,
-      "new_price": 0.33,
-      "change": 10.000000000000009
+      "new_price": 0.34,
+      "change": 13.333333333333353
     },
     {
-      "name": "Sardina sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 5.0,
-      "new_price": 4.5,
-      "change": -9.999999999999998
+      "name": "Jabón de manos dermoprotector Deliplus",
+      "category": "Gel y jabón de manos",
+      "old_price": 0.8,
+      "new_price": 0.9,
+      "change": 12.5
     },
     {
-      "name": "Sardina sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 2.0,
-      "new_price": 1.8,
-      "change": -9.999999999999998
-    },
-    {
-      "name": "Tarta helada sabor nata y chocolate Hacendado",
-      "category": "Helados",
-      "old_price": 2.0,
-      "new_price": 1.8,
-      "change": -9.999999999999998
+      "name": "Esponja de calzado incoloro brillo y protección Yak",
+      "category": "Utensilios de limpieza y calzado",
+      "old_price": 1.75,
+      "new_price": 1.95,
+      "change": 11.428571428571432
     }
   ],
   "annual_partial": true,
-  "week": -0.20273869044549997
+  "week": -0.0818150991483293
 }
