@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-10T23:50:01+01:00",
+  "captured_at": "2026-12-12T00:34:51+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -746,94 +746,102 @@
       "week": -0.0818,
       "monthly": -0.1734,
       "annual": -0.0765
+    },
+    {
+      "date": "2026-12-12T00:33:39+01:00",
+      "index": 99.8719,
+      "products": 3986,
+      "week": -0.0483,
+      "monthly": -0.2493,
+      "annual": -0.1281
     }
   ],
   "movers": [
     {
-      "name": "Sardina sin limpiar",
-      "category": "Pescado fresco",
-      "old_price": 4.5,
-      "new_price": 6.0,
-      "change": 33.33333333333333
+      "name": "Refresco limón Schweppes original",
+      "category": "Refresco de naranja y de limón",
+      "old_price": 7.76,
+      "new_price": 5.2,
+      "change": -32.98969072164948
     },
     {
       "name": "Sardina sin limpiar",
       "category": "Pescado fresco",
-      "old_price": 1.8,
-      "new_price": 2.4,
-      "change": 33.33333333333333
+      "old_price": 6.0,
+      "new_price": 4.5,
+      "change": -25.0
+    },
+    {
+      "name": "Sardina sin limpiar",
+      "category": "Pescado fresco",
+      "old_price": 2.4,
+      "new_price": 1.8,
+      "change": -25.0
     },
     {
       "name": "Boquerón limpio sin cabeza",
       "category": "Pescado fresco",
-      "old_price": 3.0,
-      "new_price": 3.9,
-      "change": 30.000000000000004
-    },
-    {
-      "name": "Banana",
-      "category": "Fruta",
-      "old_price": 0.28,
-      "new_price": 0.2,
-      "change": -28.57142857142857
+      "old_price": 3.9,
+      "new_price": 3.0,
+      "change": -23.076923076923073
     },
     {
       "name": "Boquerón sin limpiar",
       "category": "Pescado fresco",
-      "old_price": 2.63,
-      "new_price": 3.38,
-      "change": 28.517110266159705
-    },
-    {
-      "name": "Jabón de manos Vanilla Noir Deliplus",
-      "category": "Gel y jabón de manos",
-      "old_price": 2.5,
-      "new_price": 1.9,
-      "change": -24.0
+      "old_price": 3.38,
+      "new_price": 2.63,
+      "change": -22.189349112426036
     },
     {
       "name": "Boquerón limpio sin espina",
       "category": "Pescado fresco",
-      "old_price": 3.6,
-      "new_price": 4.4,
-      "change": 22.222222222222232
+      "old_price": 4.4,
+      "new_price": 3.6,
+      "change": -18.181818181818187
     },
     {
-      "name": "Limpiamáquinas lavavajillas Finish líquido",
-      "category": "Limpieza vajilla",
-      "old_price": 3.75,
-      "new_price": 2.95,
-      "change": -21.333333333333325
+      "name": "Tónica original Schweppes",
+      "category": "Tónica y bitter",
+      "old_price": 6.3,
+      "new_price": 5.52,
+      "change": -12.380952380952381
     },
     {
-      "name": "Espárragos verdes finos",
-      "category": "Verdura",
-      "old_price": 4.0,
-      "new_price": 4.55,
-      "change": 13.749999999999996
+      "name": "Pera Ercolina",
+      "category": "Fruta",
+      "old_price": 0.29,
+      "new_price": 0.26,
+      "change": -10.344827586206884
+    },
+    {
+      "name": "Melón piel de sapo",
+      "category": "Fruta",
+      "old_price": 7.72,
+      "new_price": 6.94,
+      "change": -10.103626943005173
+    },
+    {
+      "name": "Pajaritas vegetales Hacendado",
+      "category": "Pasta y fideos",
+      "old_price": 1.0,
+      "new_price": 1.1,
+      "change": 10.000000000000009
+    },
+    {
+      "name": "Tónica original Schweppes",
+      "category": "Tónica y bitter",
+      "old_price": 1.1,
+      "new_price": 0.99,
+      "change": -10.000000000000009
     },
     {
       "name": "Kiwi verde",
       "category": "Fruta",
-      "old_price": 0.3,
-      "new_price": 0.34,
-      "change": 13.333333333333353
-    },
-    {
-      "name": "Jabón de manos dermoprotector Deliplus",
-      "category": "Gel y jabón de manos",
-      "old_price": 0.8,
-      "new_price": 0.9,
-      "change": 12.5
-    },
-    {
-      "name": "Esponja de calzado incoloro brillo y protección Yak",
-      "category": "Utensilios de limpieza y calzado",
-      "old_price": 1.75,
-      "new_price": 1.95,
-      "change": 11.428571428571432
+      "old_price": 0.34,
+      "new_price": 0.37,
+      "change": 8.823529411764696
     }
   ],
   "annual_partial": true,
-  "week": -0.0818150991483293
+  "week": -0.04825104273744785
 }
