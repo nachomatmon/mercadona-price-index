@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-13T22:42:17+01:00",
+  "captured_at": "2026-12-15T02:50:30+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -770,94 +770,102 @@
       "week": -0.0473,
       "monthly": -0.2505,
       "annual": -0.1446
+    },
+    {
+      "date": "2026-12-15T02:49:09+01:00",
+      "index": 99.7829,
+      "products": 3979,
+      "week": -0.0896,
+      "monthly": -0.3159,
+      "annual": -0.2171
     }
   ],
   "movers": [
     {
-      "name": "11 Panecillos",
-      "category": "Pan de horno",
-      "old_price": 1.14,
-      "new_price": 1.14,
-      "change": 0.0
+      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
+      "category": "Refresco de cola",
+      "old_price": 1.0,
+      "new_price": 1.69,
+      "change": 69.0
     },
     {
-      "name": "11 Panecillos integrales 100%",
-      "category": "Pan de horno",
-      "old_price": 1.65,
-      "new_price": 1.65,
-      "change": 0.0
+      "name": "Refresco Fanta limón zero azúcares añadidos",
+      "category": "Refresco de naranja y de limón",
+      "old_price": 4.48,
+      "new_price": 6.56,
+      "change": 46.428571428571395
     },
     {
-      "name": "12 Artesanitos surtidos",
-      "category": "Bollería de horno",
-      "old_price": 3.5,
-      "new_price": 3.5,
-      "change": 0.0
+      "name": "Refresco Fanta naranja zero azúcares añadidos",
+      "category": "Refresco de naranja y de limón",
+      "old_price": 4.48,
+      "new_price": 6.56,
+      "change": 46.428571428571395
     },
     {
-      "name": "12 Mini croissants de mantequilla",
-      "category": "Bollería de horno",
-      "old_price": 2.15,
-      "new_price": 2.15,
-      "change": 0.0
+      "name": "Detergente ropa todo en 1 frescor floral Ariel Pods en cápsulas",
+      "category": "Detergente y suavizante ropa",
+      "old_price": 4.85,
+      "new_price": 6.9,
+      "change": 42.26804123711343
     },
     {
-      "name": "12 Mini saladas surtidas",
-      "category": "Bollería de horno",
-      "old_price": 1.4,
-      "new_price": 1.4,
-      "change": 0.0
-    },
-    {
-      "name": "2 Baguettes para hornear",
-      "category": "Pan de horno",
-      "old_price": 1.3,
-      "new_price": 1.3,
-      "change": 0.0
-    },
-    {
-      "name": "24 Mini saladas surtidas",
-      "category": "Bollería de horno",
-      "old_price": 2.8,
-      "new_price": 2.8,
-      "change": 0.0
-    },
-    {
-      "name": "3 Baguettes masa madre",
-      "category": "Pan de horno",
-      "old_price": 1.5,
-      "new_price": 1.5,
-      "change": 0.0
-    },
-    {
-      "name": "3 Barras de pan",
-      "category": "Pan de horno",
-      "old_price": 1.19,
-      "new_price": 1.19,
-      "change": 0.0
-    },
-    {
-      "name": "3 Barras de pan rebanadas",
-      "category": "Pan de horno",
-      "old_price": 1.19,
-      "new_price": 1.19,
-      "change": 0.0
-    },
-    {
-      "name": "3 Bocadillos",
-      "category": "Pan de horno",
-      "old_price": 1.04,
-      "new_price": 1.04,
-      "change": 0.0
-    },
-    {
-      "name": "3 Vegetales para microondas lavados",
+      "name": "Berenjena",
       "category": "Verdura",
+      "old_price": 0.53,
+      "new_price": 0.75,
+      "change": 41.50943396226414
+    },
+    {
+      "name": "Chocolate con leche Milka",
+      "category": "Chocolate",
       "old_price": 1.95,
+      "new_price": 1.25,
+      "change": -35.89743589743589
+    },
+    {
+      "name": "Sacapuntas doble Deliplus lápiz fino y grueso",
+      "category": "Pinceles y brochas",
+      "old_price": 2.5,
+      "new_price": 1.75,
+      "change": -30.000000000000004
+    },
+    {
+      "name": "Cereales de arroz inflado Choco Krispies Kellogg's con chocolate",
+      "category": "Cereales",
+      "old_price": 2.85,
+      "new_price": 3.65,
+      "change": 28.07017543859649
+    },
+    {
+      "name": "Detergente ropa Ariel líquido",
+      "category": "Detergente y suavizante ropa",
+      "old_price": 7.95,
+      "new_price": 5.95,
+      "change": -25.15723270440251
+    },
+    {
+      "name": "Barritas de avena y chocolate negro Crunchy Nature Valley",
+      "category": "Cereales",
+      "old_price": 2.6,
       "new_price": 1.95,
-      "change": 0.0
+      "change": -25.0
+    },
+    {
+      "name": "Refresco té sabor limón Fuze Tea",
+      "category": "Refresco de té y sin gas",
+      "old_price": 2.09,
+      "new_price": 1.59,
+      "change": -23.923444976076546
+    },
+    {
+      "name": "Bebida isotónica limón Aquarius zero azúcar",
+      "category": "Isotónico y energético",
+      "old_price": 1.79,
+      "new_price": 2.2,
+      "change": 22.9050279329609
     }
   ],
   "annual_partial": true,
-  "week": -0.04732083205689719
+  "week": -0.08959939187202792
 }
