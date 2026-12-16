@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-15T02:50:30+01:00",
+  "captured_at": "2026-12-16T03:22:51+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -778,94 +778,102 @@
       "week": -0.0896,
       "monthly": -0.3159,
       "annual": -0.2171
+    },
+    {
+      "date": "2026-12-16T03:21:19+01:00",
+      "index": 99.7599,
+      "products": 3978,
+      "week": -0.1346,
+      "monthly": -0.3353,
+      "annual": -0.2401
     }
   ],
   "movers": [
     {
-      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
-      "category": "Refresco de cola",
-      "old_price": 1.0,
-      "new_price": 1.69,
-      "change": 69.0
-    },
-    {
-      "name": "Refresco Fanta limón zero azúcares añadidos",
-      "category": "Refresco de naranja y de limón",
-      "old_price": 4.48,
-      "new_price": 6.56,
-      "change": 46.428571428571395
-    },
-    {
-      "name": "Refresco Fanta naranja zero azúcares añadidos",
-      "category": "Refresco de naranja y de limón",
-      "old_price": 4.48,
-      "new_price": 6.56,
-      "change": 46.428571428571395
-    },
-    {
-      "name": "Detergente ropa todo en 1 frescor floral Ariel Pods en cápsulas",
-      "category": "Detergente y suavizante ropa",
-      "old_price": 4.85,
-      "new_price": 6.9,
-      "change": 42.26804123711343
-    },
-    {
-      "name": "Berenjena",
+      "name": "Tomates cherry pera kumato",
       "category": "Verdura",
-      "old_price": 0.53,
-      "new_price": 0.75,
-      "change": 41.50943396226414
+      "old_price": 1.0,
+      "new_price": 1.7,
+      "change": 70.0
     },
     {
-      "name": "Chocolate con leche Milka",
-      "category": "Chocolate",
-      "old_price": 1.95,
-      "new_price": 1.25,
-      "change": -35.89743589743589
-    },
-    {
-      "name": "Sacapuntas doble Deliplus lápiz fino y grueso",
-      "category": "Pinceles y brochas",
-      "old_price": 2.5,
-      "new_price": 1.75,
-      "change": -30.000000000000004
-    },
-    {
-      "name": "Cereales de arroz inflado Choco Krispies Kellogg's con chocolate",
+      "name": "Cereales copos de trigo integral y arroz Special K Classic",
       "category": "Cereales",
-      "old_price": 2.85,
-      "new_price": 3.65,
-      "change": 28.07017543859649
+      "old_price": 2.4,
+      "new_price": 3.25,
+      "change": 35.41666666666667
     },
     {
-      "name": "Detergente ropa Ariel líquido",
-      "category": "Detergente y suavizante ropa",
-      "old_price": 7.95,
-      "new_price": 5.95,
-      "change": -25.15723270440251
+      "name": "Cerveza especial San Miguel",
+      "category": "Cerveza",
+      "old_price": 7.2,
+      "new_price": 4.92,
+      "change": -31.666666666666664
     },
     {
-      "name": "Barritas de avena y chocolate negro Crunchy Nature Valley",
-      "category": "Cereales",
-      "old_price": 2.6,
-      "new_price": 1.95,
-      "change": -25.0
+      "name": "Cerveza Estrella Damm",
+      "category": "Cerveza",
+      "old_price": 8.28,
+      "new_price": 10.44,
+      "change": 26.086956521739136
     },
     {
-      "name": "Refresco té sabor limón Fuze Tea",
-      "category": "Refresco de té y sin gas",
-      "old_price": 2.09,
-      "new_price": 1.59,
-      "change": -23.923444976076546
+      "name": "Cerveza Heineken",
+      "category": "Cerveza",
+      "old_price": 7.36,
+      "new_price": 5.68,
+      "change": -22.826086956521753
     },
     {
-      "name": "Bebida isotónica limón Aquarius zero azúcar",
-      "category": "Isotónico y energético",
-      "old_price": 1.79,
-      "new_price": 2.2,
-      "change": 22.9050279329609
+      "name": "Vino tinto Sangre de Toro Bodegas Torres DO Catalunya",
+      "category": "Vino tinto",
+      "old_price": 5.05,
+      "new_price": 4.0,
+      "change": -20.79207920792079
+    },
+    {
+      "name": "Cerveza Heineken",
+      "category": "Cerveza",
+      "old_price": 0.92,
+      "new_price": 0.74,
+      "change": -19.56521739130436
+    },
+    {
+      "name": "Cerveza tostada Turia",
+      "category": "Cerveza",
+      "old_price": 10.2,
+      "new_price": 8.28,
+      "change": -18.823529411764707
+    },
+    {
+      "name": "Cerveza Estrella Damm",
+      "category": "Cerveza",
+      "old_price": 0.75,
+      "new_price": 0.89,
+      "change": 18.666666666666675
+    },
+    {
+      "name": "Cerveza tostada Turia",
+      "category": "Cerveza",
+      "old_price": 0.87,
+      "new_price": 0.72,
+      "change": -17.24137931034483
+    },
+    {
+      "name": "Cerveza especial Estrella Galicia",
+      "category": "Cerveza",
+      "old_price": 8.16,
+      "new_price": 7.32,
+      "change": -10.29411764705882
+    },
+    {
+      "name": "Tomate rosa",
+      "category": "Verdura",
+      "old_price": 1.77,
+      "new_price": 1.9,
+      "change": 7.34463276836157
     }
   ],
   "annual_partial": true,
-  "week": -0.08959939187202792
+  "week": -0.13464133859550032
 }
