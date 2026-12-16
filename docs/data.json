@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-16T03:22:51+01:00",
+  "captured_at": "2026-12-16T18:17:38+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -786,94 +786,102 @@
       "week": -0.1346,
       "monthly": -0.3353,
       "annual": -0.2401
+    },
+    {
+      "date": "2026-12-16T18:16:08+01:00",
+      "index": 99.7933,
+      "products": 3977,
+      "week": -0.1167,
+      "monthly": -0.3209,
+      "annual": -0.2067
     }
   ],
   "movers": [
     {
-      "name": "Tomates cherry pera kumato",
+      "name": "Tomate de ramillete de Mallorca",
       "category": "Verdura",
-      "old_price": 1.0,
-      "new_price": 1.7,
-      "change": 70.0
+      "old_price": 2.95,
+      "new_price": 3.96,
+      "change": 34.23728813559321
     },
     {
-      "name": "Cereales copos de trigo integral y arroz Special K Classic",
-      "category": "Cereales",
-      "old_price": 2.4,
-      "new_price": 3.25,
-      "change": 35.41666666666667
+      "name": "Bífidus natural edulcorado probióticos Activia 0% MG 0% azúcares añadidos",
+      "category": "Bífidus",
+      "old_price": 3.3,
+      "new_price": 3.99,
+      "change": 20.90909090909092
     },
     {
-      "name": "Cerveza especial San Miguel",
-      "category": "Cerveza",
-      "old_price": 7.2,
-      "new_price": 4.92,
-      "change": -31.666666666666664
+      "name": "Bífidus natural probióticos Activia 0% MG  0% azúcares añadidos",
+      "category": "Bífidus",
+      "old_price": 3.3,
+      "new_price": 3.99,
+      "change": 20.90909090909092
     },
     {
-      "name": "Cerveza Estrella Damm",
-      "category": "Cerveza",
-      "old_price": 8.28,
-      "new_price": 10.44,
-      "change": 26.086956521739136
+      "name": "Yogur natural Danone",
+      "category": "Yogures naturales y sabores",
+      "old_price": 1.7,
+      "new_price": 1.99,
+      "change": 17.05882352941177
     },
     {
-      "name": "Cerveza Heineken",
-      "category": "Cerveza",
-      "old_price": 7.36,
-      "new_price": 5.68,
-      "change": -22.826086956521753
+      "name": "Postre de soja sabor arándanos Alpro",
+      "category": "Postres de soja",
+      "old_price": 2.0,
+      "new_price": 2.3,
+      "change": 14.999999999999991
     },
     {
-      "name": "Vino tinto Sangre de Toro Bodegas Torres DO Catalunya",
-      "category": "Vino tinto",
-      "old_price": 5.05,
-      "new_price": 4.0,
-      "change": -20.79207920792079
+      "name": "Postre de soja sabor lima limón Alpro",
+      "category": "Postres de soja",
+      "old_price": 2.0,
+      "new_price": 2.3,
+      "change": 14.999999999999991
     },
     {
-      "name": "Cerveza Heineken",
-      "category": "Cerveza",
-      "old_price": 0.92,
-      "new_price": 0.74,
-      "change": -19.56521739130436
+      "name": "Postre de soja sabor natural con coco Alpro",
+      "category": "Postres de soja",
+      "old_price": 2.0,
+      "new_price": 2.3,
+      "change": 14.999999999999991
     },
     {
-      "name": "Cerveza tostada Turia",
-      "category": "Cerveza",
-      "old_price": 10.2,
-      "new_price": 8.28,
-      "change": -18.823529411764707
+      "name": "Bombones de chocolate con leche Lindor Lindt",
+      "category": "Chocolate",
+      "old_price": 7.95,
+      "new_price": 6.8,
+      "change": -14.465408805031455
     },
     {
-      "name": "Cerveza Estrella Damm",
-      "category": "Cerveza",
-      "old_price": 0.75,
-      "new_price": 0.89,
-      "change": 18.666666666666675
-    },
-    {
-      "name": "Cerveza tostada Turia",
-      "category": "Cerveza",
-      "old_price": 0.87,
-      "new_price": 0.72,
-      "change": -17.24137931034483
-    },
-    {
-      "name": "Cerveza especial Estrella Galicia",
-      "category": "Cerveza",
-      "old_price": 8.16,
-      "new_price": 7.32,
-      "change": -10.29411764705882
+      "name": "Kiwi verde",
+      "category": "Fruta",
+      "old_price": 0.37,
+      "new_price": 0.4,
+      "change": 8.108108108108114
     },
     {
       "name": "Tomate rosa",
       "category": "Verdura",
-      "old_price": 1.77,
-      "new_price": 1.9,
-      "change": 7.34463276836157
+      "old_price": 1.9,
+      "new_price": 1.77,
+      "change": -6.842105263157894
+    },
+    {
+      "name": "Pimiento rojo",
+      "category": "Verdura",
+      "old_price": 0.93,
+      "new_price": 0.99,
+      "change": 6.451612903225801
+    },
+    {
+      "name": "Bombones Ferrero Rocher",
+      "category": "Chocolate",
+      "old_price": 6.35,
+      "new_price": 5.95,
+      "change": -6.299212598425186
     }
   ],
   "annual_partial": true,
-  "week": -0.13464133859550032
+  "week": -0.1167431170604658
 }
