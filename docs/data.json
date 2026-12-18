@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-17T14:10:25+01:00",
+  "captured_at": "2026-12-18T13:50:26+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -802,94 +802,102 @@
       "week": -0.1518,
       "monthly": -0.329,
       "annual": -0.1978
+    },
+    {
+      "date": "2026-12-18T13:49:02+01:00",
+      "index": 99.7701,
+      "products": 3977,
+      "week": -0.1039,
+      "monthly": -0.3593,
+      "annual": -0.2299
     }
   ],
   "movers": [
     {
-      "name": "Dentífrico Max Fresh Colgate sabor menta fresca",
-      "category": "Higiene bucal",
-      "old_price": 2.25,
-      "new_price": 2.85,
-      "change": 26.66666666666666
+      "name": "Mini chorizo ibérico extra La Hacienda del ibérico",
+      "category": "Embutido curado",
+      "old_price": 2.65,
+      "new_price": 2.2,
+      "change": -16.981132075471685
     },
     {
-      "name": "Piruleta de chocolate Navidad Hacendado",
-      "category": "Chocolate",
-      "old_price": 1.35,
-      "new_price": 1.0,
-      "change": -25.92592592592593
+      "name": "Mini salchichón ibérico extra La Hacienda del ibérico",
+      "category": "Embutido curado",
+      "old_price": 2.65,
+      "new_price": 2.2,
+      "change": -16.981132075471685
     },
     {
-      "name": "Protegeslip Flexiform Carefree Cotton feel regular + tanga",
-      "category": "Higiene íntima",
-      "old_price": 1.55,
-      "new_price": 1.9,
-      "change": 22.580645161290303
-    },
-    {
-      "name": "Dentífrico Pro-Expert Oral-B sabor menta especiada",
-      "category": "Higiene bucal",
-      "old_price": 2.5,
-      "new_price": 2.85,
-      "change": 14.000000000000012
-    },
-    {
-      "name": "Lavavajillas Total Somat en gel 5 en 1",
-      "category": "Limpieza vajilla",
-      "old_price": 5.25,
-      "new_price": 4.55,
-      "change": -13.333333333333341
-    },
-    {
-      "name": "Gambón grande congelado",
-      "category": "Marisco",
-      "old_price": 18.0,
-      "new_price": 15.9,
-      "change": -11.66666666666667
-    },
-    {
-      "name": "Helado sándwich sabor nata Hacendado",
-      "category": "Helados",
+      "name": "Chorizo ibérico extra La Hacienda del ibérico lonchas",
+      "category": "Embutido curado",
       "old_price": 2.3,
-      "new_price": 2.4,
-      "change": 4.347826086956519
+      "new_price": 1.95,
+      "change": -15.217391304347816
     },
     {
-      "name": "Medios cocos helados Hacendado",
-      "category": "Helados",
-      "old_price": 2.7,
-      "new_price": 2.8,
-      "change": 3.703703703703698
-    },
-    {
-      "name": "Helado Mochi coco Hacendado",
-      "category": "Helados",
-      "old_price": 2.9,
-      "new_price": 3.0,
-      "change": 3.4482758620689724
-    },
-    {
-      "name": "Helado Mochi mango Hacendado",
-      "category": "Helados",
-      "old_price": 2.9,
-      "new_price": 3.0,
-      "change": 3.4482758620689724
-    },
-    {
-      "name": "Helado bombón negro sabor nata Hacendado",
-      "category": "Helados",
-      "old_price": 3.2,
-      "new_price": 3.3,
-      "change": 3.124999999999978
-    },
-    {
-      "name": "Helado hielo sorbete con horchata Hacendado",
-      "category": "Helados",
+      "name": "Salchichón ibérico extra La Hacienda del ibérico lonchas",
+      "category": "Embutido curado",
       "old_price": 2.3,
-      "new_price": 2.35,
-      "change": 2.1739130434782705
+      "new_price": 1.95,
+      "change": -15.217391304347816
+    },
+    {
+      "name": "Boquerón limpio sin cabeza",
+      "category": "Pescado fresco",
+      "old_price": 3.0,
+      "new_price": 3.45,
+      "change": 15.000000000000014
+    },
+    {
+      "name": "Boquerón sin limpiar",
+      "category": "Pescado fresco",
+      "old_price": 2.63,
+      "new_price": 3.0,
+      "change": 14.068441064638781
+    },
+    {
+      "name": "Piña",
+      "category": "Fruta",
+      "old_price": 3.74,
+      "new_price": 3.28,
+      "change": -12.299465240641716
+    },
+    {
+      "name": "Surtido de ibéricos La Hacienda del ibérico lonchas",
+      "category": "Jamón serrano",
+      "old_price": 6.75,
+      "new_price": 5.95,
+      "change": -11.851851851851848
+    },
+    {
+      "name": "Boquerón limpio sin espina",
+      "category": "Pescado fresco",
+      "old_price": 3.6,
+      "new_price": 4.0,
+      "change": 11.111111111111116
+    },
+    {
+      "name": "Medio rodaballo",
+      "category": "Pescado fresco",
+      "old_price": 17.28,
+      "new_price": 15.84,
+      "change": -8.333333333333337
+    },
+    {
+      "name": "Ajos morados",
+      "category": "Verdura",
+      "old_price": 1.85,
+      "new_price": 1.7,
+      "change": -8.108108108108114
+    },
+    {
+      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
+      "category": "Refresco de cola",
+      "old_price": 10.8,
+      "new_price": 11.64,
+      "change": 7.777777777777772
     }
   ],
   "annual_partial": true,
-  "week": -0.15176228909081146
+  "week": -0.10394296298436245
 }
