@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-21T16:28:45+01:00",
+  "captured_at": "2026-12-22T15:06:19+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -834,94 +834,102 @@
       "week": -0.1913,
       "monthly": -0.4414,
       "annual": -0.2538
+    },
+    {
+      "date": "2026-12-22T15:04:53+01:00",
+      "index": 99.6947,
+      "products": 3969,
+      "week": -0.1776,
+      "monthly": -0.4962,
+      "annual": -0.3053
     }
   ],
   "movers": [
     {
-      "name": "Banana",
+      "name": "Cerveza Estrella Damm",
+      "category": "Cerveza",
+      "old_price": 10.44,
+      "new_price": 8.28,
+      "change": -20.68965517241379
+    },
+    {
+      "name": "Cerveza doble malta Voll-Damm",
+      "category": "Cerveza",
+      "old_price": 6.24,
+      "new_price": 5.1,
+      "change": -18.26923076923078
+    },
+    {
+      "name": "Volovanes Confiletas",
+      "category": "Pan tostado y rallado",
+      "old_price": 2.0,
+      "new_price": 1.65,
+      "change": -17.500000000000004
+    },
+    {
+      "name": "Cerveza Estrella Damm",
+      "category": "Cerveza",
+      "old_price": 0.89,
+      "new_price": 0.75,
+      "change": -15.73033707865169
+    },
+    {
+      "name": "Cerveza doble malta Voll-Damm",
+      "category": "Cerveza",
+      "old_price": 1.04,
+      "new_price": 0.89,
+      "change": -14.423076923076927
+    },
+    {
+      "name": "Mousse de pato con pimienta verde Hacendado",
+      "category": "Paté y sobrasada",
+      "old_price": 1.75,
+      "new_price": 1.5,
+      "change": -14.28571428571429
+    },
+    {
+      "name": "Cerveza especial Estrella Galicia",
+      "category": "Cerveza",
+      "old_price": 9.2,
+      "new_price": 7.9,
+      "change": -14.130434782608681
+    },
+    {
+      "name": "Plátano de Canarias IGP",
       "category": "Fruta",
-      "old_price": 0.2,
+      "old_price": 0.44,
+      "new_price": 0.39,
+      "change": -11.363636363636365
+    },
+    {
+      "name": "Pera Conferencia",
+      "category": "Fruta",
+      "old_price": 0.47,
+      "new_price": 0.42,
+      "change": -10.638297872340418
+    },
+    {
+      "name": "Pimiento verde freír",
+      "category": "Verdura",
+      "old_price": 0.35,
+      "new_price": 0.38,
+      "change": 8.571428571428585
+    },
+    {
+      "name": "Tomate pera",
+      "category": "Verdura",
+      "old_price": 0.26,
       "new_price": 0.28,
-      "change": 40.000000000000014
+      "change": 7.692307692307709
     },
     {
-      "name": "Queso untar light Philadelphia",
-      "category": "Queso untable, fresco y especialidades",
-      "old_price": 2.9,
-      "new_price": 1.95,
-      "change": -32.758620689655174
-    },
-    {
-      "name": "Queso untar original Philadelphia",
-      "category": "Queso untable, fresco y especialidades",
-      "old_price": 2.9,
-      "new_price": 1.95,
-      "change": -32.758620689655174
-    },
-    {
-      "name": "Eau de parfum hombre Noite My Soul",
-      "category": "Perfume y colonia",
-      "old_price": 13.0,
-      "new_price": 9.0,
-      "change": -30.76923076923077
-    },
-    {
-      "name": "Eau de parfum hombre Virent My Soul",
-      "category": "Perfume y colonia",
-      "old_price": 13.0,
-      "new_price": 9.0,
-      "change": -30.76923076923077
-    },
-    {
-      "name": "Eau de parfum mujer Rubis My Soul",
-      "category": "Perfume y colonia",
-      "old_price": 13.0,
-      "new_price": 9.0,
-      "change": -30.76923076923077
-    },
-    {
-      "name": "Lote hombre Faris Aqua Royale",
-      "category": "Perfume y colonia",
-      "old_price": 8.0,
-      "new_price": 6.0,
-      "change": -25.0
-    },
-    {
-      "name": "Manzana roja dulce",
-      "category": "Fruta",
-      "old_price": 0.4,
-      "new_price": 0.5,
-      "change": 25.0
-    },
-    {
-      "name": "Cacao soluble instantáneo Nesquik",
-      "category": "Cacao soluble y chocolate a la taza",
-      "old_price": 12.95,
-      "new_price": 16.15,
-      "change": 24.710424710424704
-    },
-    {
-      "name": "Tónica original Schweppes",
-      "category": "Tónica y bitter",
-      "old_price": 1.6,
-      "new_price": 1.99,
-      "change": 24.374999999999993
-    },
-    {
-      "name": "Bebida energética Red Bull",
-      "category": "Isotónico y energético",
-      "old_price": 11.04,
-      "new_price": 8.4,
-      "change": -23.913043478260864
-    },
-    {
-      "name": "Manzanas rojas dulces",
-      "category": "Fruta",
-      "old_price": 2.83,
-      "new_price": 3.45,
-      "change": 21.908127208480565
+      "name": "Lote Flection Sports Edition 6 hojas Deliplus",
+      "category": "Afeitado y cuidado para hombre",
+      "old_price": 14.0,
+      "new_price": 13.0,
+      "change": -7.14285714285714
     }
   ],
   "annual_partial": true,
-  "week": -0.19128752071354427
+  "week": -0.17761262387895727
 }
