@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-22T15:06:19+01:00",
+  "captured_at": "2026-12-23T14:53:23+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -842,94 +842,102 @@
       "week": -0.1776,
       "monthly": -0.4962,
       "annual": -0.3053
+    },
+    {
+      "date": "2026-12-23T14:52:04+01:00",
+      "index": 99.6858,
+      "products": 3969,
+      "week": -0.2041,
+      "monthly": -0.5214,
+      "annual": -0.3142
     }
   ],
   "movers": [
     {
-      "name": "Cerveza Estrella Damm",
-      "category": "Cerveza",
-      "old_price": 10.44,
-      "new_price": 8.28,
-      "change": -20.68965517241379
-    },
-    {
-      "name": "Cerveza doble malta Voll-Damm",
-      "category": "Cerveza",
-      "old_price": 6.24,
-      "new_price": 5.1,
-      "change": -18.26923076923078
-    },
-    {
-      "name": "Volovanes Confiletas",
-      "category": "Pan tostado y rallado",
-      "old_price": 2.0,
-      "new_price": 1.65,
-      "change": -17.500000000000004
-    },
-    {
-      "name": "Cerveza Estrella Damm",
-      "category": "Cerveza",
-      "old_price": 0.89,
-      "new_price": 0.75,
-      "change": -15.73033707865169
-    },
-    {
-      "name": "Cerveza doble malta Voll-Damm",
-      "category": "Cerveza",
-      "old_price": 1.04,
-      "new_price": 0.89,
-      "change": -14.423076923076927
-    },
-    {
-      "name": "Mousse de pato con pimienta verde Hacendado",
-      "category": "Paté y sobrasada",
-      "old_price": 1.75,
+      "name": "Tónica original Schweppes",
+      "category": "Tónica y bitter",
+      "old_price": 1.99,
       "new_price": 1.5,
-      "change": -14.28571428571429
+      "change": -24.623115577889443
     },
     {
-      "name": "Cerveza especial Estrella Galicia",
-      "category": "Cerveza",
-      "old_price": 9.2,
-      "new_price": 7.9,
-      "change": -14.130434782608681
+      "name": "Uva en almibar pelada y sin semillas Hacendado",
+      "category": "Conservas de verdura y frutas",
+      "old_price": 2.2,
+      "new_price": 1.8,
+      "change": -18.181818181818187
     },
     {
-      "name": "Plátano de Canarias IGP",
+      "name": "Lima",
       "category": "Fruta",
-      "old_price": 0.44,
-      "new_price": 0.39,
-      "change": -11.363636363636365
+      "old_price": 0.34,
+      "new_price": 0.29,
+      "change": -14.705882352941192
     },
     {
-      "name": "Pera Conferencia",
+      "name": "Col lombarda",
+      "category": "Verdura",
+      "old_price": 2.3,
+      "new_price": 1.98,
+      "change": -13.913043478260867
+    },
+    {
+      "name": "Lambrusco rosado dell'Emilia Piccolo Giovanni",
+      "category": "Vino lambrusco y espumoso",
+      "old_price": 2.15,
+      "new_price": 1.9,
+      "change": -11.627906976744185
+    },
+    {
+      "name": "Mini tartaletas Confiletas",
+      "category": "Pan tostado y rallado",
+      "old_price": 1.75,
+      "new_price": 1.55,
+      "change": -11.428571428571422
+    },
+    {
+      "name": "Mini volovanes Confiletas",
+      "category": "Pan tostado y rallado",
+      "old_price": 1.75,
+      "new_price": 1.55,
+      "change": -11.428571428571422
+    },
+    {
+      "name": "Cava brut Cabré & Sabaté",
+      "category": "Sidra y cava",
+      "old_price": 3.15,
+      "new_price": 2.8,
+      "change": -11.111111111111116
+    },
+    {
+      "name": "Piña en su jugo Hacendado rodajas",
+      "category": "Conservas de verdura y frutas",
+      "old_price": 1.9,
+      "new_price": 1.7,
+      "change": -10.526315789473683
+    },
+    {
+      "name": "Mango",
       "category": "Fruta",
-      "old_price": 0.47,
-      "new_price": 0.42,
-      "change": -10.638297872340418
+      "old_price": 1.47,
+      "new_price": 1.32,
+      "change": -10.20408163265305
     },
     {
-      "name": "Pimiento verde freír",
-      "category": "Verdura",
-      "old_price": 0.35,
-      "new_price": 0.38,
-      "change": 8.571428571428585
+      "name": "Acondicionador Liso Brillante TRESemmé cabello apagado o sin brillo",
+      "category": "Acondicionador y mascarilla",
+      "old_price": 3.25,
+      "new_price": 2.95,
+      "change": -9.23076923076922
     },
     {
-      "name": "Tomate pera",
-      "category": "Verdura",
-      "old_price": 0.26,
-      "new_price": 0.28,
-      "change": 7.692307692307709
-    },
-    {
-      "name": "Lote Flection Sports Edition 6 hojas Deliplus",
-      "category": "Afeitado y cuidado para hombre",
-      "old_price": 14.0,
-      "new_price": 13.0,
-      "change": -7.14285714285714
+      "name": "Champú Liso Brillante TRESemmé cabello apagado o sin brillo",
+      "category": "Champú",
+      "old_price": 3.25,
+      "new_price": 2.95,
+      "change": -9.23076923076922
     }
   ],
   "annual_partial": true,
-  "week": -0.17761262387895727
+  "week": -0.2041219974740045
 }
