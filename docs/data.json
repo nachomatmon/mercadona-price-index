@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-23T14:53:23+01:00",
+  "captured_at": "2026-12-24T14:56:57+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -850,94 +850,102 @@
       "week": -0.2041,
       "monthly": -0.5214,
       "annual": -0.3142
+    },
+    {
+      "date": "2026-12-24T14:55:37+01:00",
+      "index": 99.685,
+      "products": 3966,
+      "week": -0.1799,
+      "monthly": -0.513,
+      "annual": -0.315
     }
   ],
   "movers": [
     {
-      "name": "Tónica original Schweppes",
-      "category": "Tónica y bitter",
-      "old_price": 1.99,
-      "new_price": 1.5,
-      "change": -24.623115577889443
+      "name": "Desodorante invisible black + white Rexona antimanchas",
+      "category": "Desodorante",
+      "old_price": 2.25,
+      "new_price": 2.9,
+      "change": 28.888888888888875
     },
     {
-      "name": "Uva en almibar pelada y sin semillas Hacendado",
-      "category": "Conservas de verdura y frutas",
-      "old_price": 2.2,
-      "new_price": 1.8,
-      "change": -18.181818181818187
+      "name": "Desodorante invisible ice fresh Rexona Men antitranspirante y antimanchas",
+      "category": "Desodorante",
+      "old_price": 2.25,
+      "new_price": 2.9,
+      "change": 28.888888888888875
     },
     {
-      "name": "Lima",
+      "name": "Desodorante roll-on original Dove antitranspirante",
+      "category": "Desodorante",
+      "old_price": 2.15,
+      "new_price": 2.65,
+      "change": 23.25581395348837
+    },
+    {
+      "name": "Manzana roja dulce",
       "category": "Fruta",
-      "old_price": 0.34,
-      "new_price": 0.29,
-      "change": -14.705882352941192
+      "old_price": 0.52,
+      "new_price": 0.63,
+      "change": 21.153846153846146
+    },
+    {
+      "name": "Colgador WC Power Activ Pino Bref",
+      "category": "Limpieza baño y WC",
+      "old_price": 2.45,
+      "new_price": 2.95,
+      "change": 20.408163265306122
+    },
+    {
+      "name": "Salsa Original Ligeresa",
+      "category": "Mayonesa, ketchup y mostaza",
+      "old_price": 2.15,
+      "new_price": 2.5,
+      "change": 16.279069767441868
+    },
+    {
+      "name": "Coquina precocida descongelada",
+      "category": "Marisco",
+      "old_price": 5.8,
+      "new_price": 4.9,
+      "change": -15.517241379310331
+    },
+    {
+      "name": "Paté 100% vegetal Delicass receta clásica",
+      "category": "Paté y sobrasada",
+      "old_price": 2.95,
+      "new_price": 2.5,
+      "change": -15.254237288135597
+    },
+    {
+      "name": "Mayonesa Hellmann's",
+      "category": "Mayonesa, ketchup y mostaza",
+      "old_price": 2.65,
+      "new_price": 2.95,
+      "change": 11.320754716981153
     },
     {
       "name": "Col lombarda",
       "category": "Verdura",
-      "old_price": 2.3,
-      "new_price": 1.98,
-      "change": -13.913043478260867
+      "old_price": 1.98,
+      "new_price": 2.2,
+      "change": 11.111111111111116
     },
     {
-      "name": "Lambrusco rosado dell'Emilia Piccolo Giovanni",
-      "category": "Vino lambrusco y espumoso",
-      "old_price": 2.15,
-      "new_price": 1.9,
-      "change": -11.627906976744185
+      "name": "Desodorante original Dove antitranspirante",
+      "category": "Desodorante",
+      "old_price": 3.4,
+      "new_price": 3.75,
+      "change": 10.294117647058831
     },
     {
-      "name": "Mini tartaletas Confiletas",
-      "category": "Pan tostado y rallado",
-      "old_price": 1.75,
-      "new_price": 1.55,
-      "change": -11.428571428571422
-    },
-    {
-      "name": "Mini volovanes Confiletas",
-      "category": "Pan tostado y rallado",
-      "old_price": 1.75,
-      "new_price": 1.55,
-      "change": -11.428571428571422
-    },
-    {
-      "name": "Cava brut Cabré & Sabaté",
-      "category": "Sidra y cava",
-      "old_price": 3.15,
-      "new_price": 2.8,
-      "change": -11.111111111111116
-    },
-    {
-      "name": "Piña en su jugo Hacendado rodajas",
-      "category": "Conservas de verdura y frutas",
-      "old_price": 1.9,
-      "new_price": 1.7,
-      "change": -10.526315789473683
-    },
-    {
-      "name": "Mango",
+      "name": "Kiwi verde",
       "category": "Fruta",
-      "old_price": 1.47,
-      "new_price": 1.32,
-      "change": -10.20408163265305
-    },
-    {
-      "name": "Acondicionador Liso Brillante TRESemmé cabello apagado o sin brillo",
-      "category": "Acondicionador y mascarilla",
-      "old_price": 3.25,
-      "new_price": 2.95,
-      "change": -9.23076923076922
-    },
-    {
-      "name": "Champú Liso Brillante TRESemmé cabello apagado o sin brillo",
-      "category": "Champú",
-      "old_price": 3.25,
-      "new_price": 2.95,
-      "change": -9.23076923076922
+      "old_price": 0.4,
+      "new_price": 0.37,
+      "change": -7.500000000000007
     }
   ],
   "annual_partial": true,
-  "week": -0.2041219974740045
+  "week": -0.17992358592825042
 }
