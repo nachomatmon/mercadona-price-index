@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-24T14:56:57+01:00",
+  "captured_at": "2026-12-25T14:51:44+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -858,94 +858,102 @@
       "week": -0.1799,
       "monthly": -0.513,
       "annual": -0.315
+    },
+    {
+      "date": "2026-12-25T14:50:26+01:00",
+      "index": 99.682,
+      "products": 3965,
+      "week": -0.1442,
+      "monthly": -0.5174,
+      "annual": -0.318
     }
   ],
   "movers": [
     {
-      "name": "Desodorante invisible black + white Rexona antimanchas",
-      "category": "Desodorante",
-      "old_price": 2.25,
-      "new_price": 2.9,
-      "change": 28.888888888888875
+      "name": "Col lombarda",
+      "category": "Verdura",
+      "old_price": 2.2,
+      "new_price": 1.98,
+      "change": -10.000000000000009
     },
     {
-      "name": "Desodorante invisible ice fresh Rexona Men antitranspirante y antimanchas",
-      "category": "Desodorante",
-      "old_price": 2.25,
-      "new_price": 2.9,
-      "change": 28.888888888888875
+      "name": "Limón",
+      "category": "Fruta",
+      "old_price": 0.5,
+      "new_price": 0.53,
+      "change": 6.000000000000005
     },
     {
-      "name": "Desodorante roll-on original Dove antitranspirante",
-      "category": "Desodorante",
-      "old_price": 2.15,
-      "new_price": 2.65,
-      "change": 23.25581395348837
+      "name": "Alcachofa",
+      "category": "Verdura",
+      "old_price": 0.92,
+      "new_price": 0.87,
+      "change": -5.434782608695654
+    },
+    {
+      "name": "Piña",
+      "category": "Fruta",
+      "old_price": 3.1,
+      "new_price": 2.94,
+      "change": -5.161290322580648
+    },
+    {
+      "name": "Berenjena",
+      "category": "Verdura",
+      "old_price": 0.84,
+      "new_price": 0.81,
+      "change": -3.5714285714285587
     },
     {
       "name": "Manzana roja dulce",
       "category": "Fruta",
-      "old_price": 0.52,
-      "new_price": 0.63,
-      "change": 21.153846153846146
+      "old_price": 0.63,
+      "new_price": 0.65,
+      "change": 3.1746031746031855
     },
     {
-      "name": "Colgador WC Power Activ Pino Bref",
-      "category": "Limpieza baño y WC",
-      "old_price": 2.45,
-      "new_price": 2.95,
-      "change": 20.408163265306122
-    },
-    {
-      "name": "Salsa Original Ligeresa",
-      "category": "Mayonesa, ketchup y mostaza",
-      "old_price": 2.15,
-      "new_price": 2.5,
-      "change": 16.279069767441868
-    },
-    {
-      "name": "Coquina precocida descongelada",
-      "category": "Marisco",
-      "old_price": 5.8,
-      "new_price": 4.9,
-      "change": -15.517241379310331
-    },
-    {
-      "name": "Paté 100% vegetal Delicass receta clásica",
-      "category": "Paté y sobrasada",
-      "old_price": 2.95,
-      "new_price": 2.5,
-      "change": -15.254237288135597
-    },
-    {
-      "name": "Mayonesa Hellmann's",
-      "category": "Mayonesa, ketchup y mostaza",
-      "old_price": 2.65,
-      "new_price": 2.95,
-      "change": 11.320754716981153
-    },
-    {
-      "name": "Col lombarda",
+      "name": "Yuca",
       "category": "Verdura",
-      "old_price": 1.98,
-      "new_price": 2.2,
-      "change": 11.111111111111116
+      "old_price": 2.18,
+      "new_price": 2.24,
+      "change": 2.752293577981657
     },
     {
-      "name": "Desodorante original Dove antitranspirante",
-      "category": "Desodorante",
-      "old_price": 3.4,
-      "new_price": 3.75,
-      "change": 10.294117647058831
+      "name": "Brócoli",
+      "category": "Verdura",
+      "old_price": 1.22,
+      "new_price": 1.19,
+      "change": -2.4590163934426257
     },
     {
-      "name": "Kiwi verde",
+      "name": "Mango",
       "category": "Fruta",
-      "old_price": 0.4,
-      "new_price": 0.37,
-      "change": -7.500000000000007
+      "old_price": 1.29,
+      "new_price": 1.26,
+      "change": -2.3255813953488413
+    },
+    {
+      "name": "Tomate rosa",
+      "category": "Verdura",
+      "old_price": 1.77,
+      "new_price": 1.73,
+      "change": -2.259887005649719
+    },
+    {
+      "name": "Medio melón piel de sapo",
+      "category": "Fruta",
+      "old_price": 3.95,
+      "new_price": 3.88,
+      "change": -1.7721518987341867
+    },
+    {
+      "name": "Papaya",
+      "category": "Fruta",
+      "old_price": 2.74,
+      "new_price": 2.7,
+      "change": -1.4598540145985384
     }
   ],
   "annual_partial": true,
-  "week": -0.17992358592825042
+  "week": -0.14422488574454917
 }
