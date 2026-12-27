@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-26T14:09:24+01:00",
+  "captured_at": "2026-12-27T14:22:27+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -874,94 +874,102 @@
       "week": -0.166,
       "monthly": -0.5291,
       "annual": -0.3216
+    },
+    {
+      "date": "2026-12-27T14:21:14+01:00",
+      "index": 99.6779,
+      "products": 3960,
+      "week": -0.1657,
+      "monthly": -0.5288,
+      "annual": -0.3221
     }
   ],
   "movers": [
     {
-      "name": "Vasos decoración Navidad Bosque Verde reutilizables",
-      "category": "Menaje y conservación de alimentos",
-      "old_price": 2.25,
-      "new_price": 1.8,
-      "change": -19.999999999999996
+      "name": "Pera Ercolina",
+      "category": "Fruta",
+      "old_price": 0.26,
+      "new_price": 0.29,
+      "change": 11.538461538461519
     },
     {
-      "name": "Huevo hilado",
-      "category": "Huevos",
-      "old_price": 3.6,
-      "new_price": 2.9,
-      "change": -19.444444444444454
-    },
-    {
-      "name": "Surtido mini tortillas de patata Listo para Comer",
-      "category": "Platos preparados calientes",
-      "old_price": 18.0,
-      "new_price": 15.0,
-      "change": -16.666666666666664
+      "name": "Kiwi verde",
+      "category": "Fruta",
+      "old_price": 0.37,
+      "new_price": 0.4,
+      "change": 8.108108108108114
     },
     {
       "name": "Limón",
       "category": "Fruta",
-      "old_price": 0.53,
-      "new_price": 0.5,
-      "change": -5.660377358490576
+      "old_price": 0.5,
+      "new_price": 0.53,
+      "change": 6.000000000000005
     },
     {
-      "name": "Mandarina",
+      "name": "Manzana roja dulce",
       "category": "Fruta",
-      "old_price": 0.39,
-      "new_price": 0.37,
-      "change": -5.128205128205132
-    },
-    {
-      "name": "Berenjena",
-      "category": "Verdura",
-      "old_price": 0.81,
-      "new_price": 0.77,
-      "change": -4.938271604938271
-    },
-    {
-      "name": "Ginebra London Dry Gin Tanqueray",
-      "category": "Licores",
-      "old_price": 12.95,
-      "new_price": 13.5,
-      "change": 4.247104247104261
+      "old_price": 0.65,
+      "new_price": 0.68,
+      "change": 4.615384615384621
     },
     {
       "name": "Aguacate",
       "category": "Fruta",
-      "old_price": 1.18,
-      "new_price": 1.23,
-      "change": 4.237288135593231
+      "old_price": 1.23,
+      "new_price": 1.18,
+      "change": -4.0650406504065035
     },
     {
-      "name": "Melón piel de sapo",
+      "name": "Tomate ensalada",
+      "category": "Verdura",
+      "old_price": 0.6,
+      "new_price": 0.58,
+      "change": -3.3333333333333326
+    },
+    {
+      "name": "Piña",
       "category": "Fruta",
-      "old_price": 6.59,
-      "new_price": 6.34,
-      "change": -3.793626707132014
+      "old_price": 3.02,
+      "new_price": 3.1,
+      "change": 2.6490066225165476
+    },
+    {
+      "name": "Granada",
+      "category": "Fruta",
+      "old_price": 1.17,
+      "new_price": 1.14,
+      "change": -2.564102564102566
+    },
+    {
+      "name": "Brócoli",
+      "category": "Verdura",
+      "old_price": 1.19,
+      "new_price": 1.16,
+      "change": -2.5210084033613467
+    },
+    {
+      "name": "Mango",
+      "category": "Fruta",
+      "old_price": 1.26,
+      "new_price": 1.23,
+      "change": -2.3809523809523836
+    },
+    {
+      "name": "Col lombarda",
+      "category": "Verdura",
+      "old_price": 1.94,
+      "new_price": 1.98,
+      "change": 2.0618556701030855
     },
     {
       "name": "Papaya",
       "category": "Fruta",
-      "old_price": 2.7,
-      "new_price": 2.6,
-      "change": -3.703703703703709
-    },
-    {
-      "name": "Whisky escocés Ballantine's",
-      "category": "Licores",
-      "old_price": 12.95,
-      "new_price": 12.5,
-      "change": -3.474903474903468
-    },
-    {
-      "name": "Tomate rosa",
-      "category": "Verdura",
-      "old_price": 1.73,
-      "new_price": 1.67,
-      "change": -3.4682080924855474
+      "old_price": 2.6,
+      "new_price": 2.55,
+      "change": -1.9230769230769384
     }
   ],
   "annual_partial": true,
-  "week": -0.16603777455532054
+  "week": -0.16567990924966125
 }
