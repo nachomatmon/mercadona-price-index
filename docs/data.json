@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-27T14:22:27+01:00",
+  "captured_at": "2026-12-28T17:44:42+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -882,94 +882,102 @@
       "week": -0.1657,
       "monthly": -0.5288,
       "annual": -0.3221
+    },
+    {
+      "date": "2026-12-28T17:43:12+01:00",
+      "index": 99.7186,
+      "products": 3961,
+      "week": -0.0901,
+      "monthly": -0.5031,
+      "annual": -0.2814
     }
   ],
   "movers": [
     {
-      "name": "Pera Ercolina",
-      "category": "Fruta",
-      "old_price": 0.26,
-      "new_price": 0.29,
-      "change": 11.538461538461519
+      "name": "Barritas de avena y chocolate negro Crunchy Nature Valley",
+      "category": "Cereales",
+      "old_price": 1.95,
+      "new_price": 2.6,
+      "change": 33.33333333333335
     },
     {
-      "name": "Kiwi verde",
-      "category": "Fruta",
-      "old_price": 0.37,
-      "new_price": 0.4,
-      "change": 8.108108108108114
-    },
-    {
-      "name": "Limón",
-      "category": "Fruta",
-      "old_price": 0.5,
-      "new_price": 0.53,
-      "change": 6.000000000000005
-    },
-    {
-      "name": "Manzana roja dulce",
-      "category": "Fruta",
-      "old_price": 0.65,
-      "new_price": 0.68,
-      "change": 4.615384615384621
-    },
-    {
-      "name": "Aguacate",
-      "category": "Fruta",
-      "old_price": 1.23,
-      "new_price": 1.18,
-      "change": -4.0650406504065035
-    },
-    {
-      "name": "Tomate ensalada",
+      "name": "Tomate rosa",
       "category": "Verdura",
-      "old_price": 0.6,
-      "new_price": 0.58,
-      "change": -3.3333333333333326
+      "old_price": 1.67,
+      "new_price": 1.22,
+      "change": -26.94610778443114
     },
     {
-      "name": "Piña",
+      "name": "Bebida energética Vice Guava Monster Energy Ultra zero azúcar",
+      "category": "Isotónico y energético",
+      "old_price": 1.49,
+      "new_price": 1.89,
+      "change": 26.8456375838926
+    },
+    {
+      "name": "Agua mineral grande Viladrau",
+      "category": "Agua",
+      "old_price": 0.55,
+      "new_price": 0.69,
+      "change": 25.45454545454544
+    },
+    {
+      "name": "Agua mineral grande Viladrau",
+      "category": "Agua",
+      "old_price": 3.3,
+      "new_price": 4.14,
+      "change": 25.45454545454544
+    },
+    {
+      "name": "Turrón tres chocolates con trozos de galleta Hacendado",
+      "category": "Turrones",
+      "old_price": 2.0,
+      "new_price": 1.5,
+      "change": -25.0
+    },
+    {
+      "name": "Uva blanca sin semillas",
       "category": "Fruta",
-      "old_price": 3.02,
-      "new_price": 3.1,
-      "change": 2.6490066225165476
-    },
-    {
-      "name": "Granada",
-      "category": "Fruta",
-      "old_price": 1.17,
-      "new_price": 1.14,
-      "change": -2.564102564102566
-    },
-    {
-      "name": "Brócoli",
-      "category": "Verdura",
-      "old_price": 1.19,
-      "new_price": 1.16,
-      "change": -2.5210084033613467
-    },
-    {
-      "name": "Mango",
-      "category": "Fruta",
-      "old_price": 1.26,
-      "new_price": 1.23,
-      "change": -2.3809523809523836
-    },
-    {
-      "name": "Col lombarda",
-      "category": "Verdura",
-      "old_price": 1.94,
-      "new_price": 1.98,
-      "change": 2.0618556701030855
-    },
-    {
-      "name": "Papaya",
-      "category": "Fruta",
-      "old_price": 2.6,
+      "old_price": 3.36,
       "new_price": 2.55,
-      "change": -1.9230769230769384
+      "change": -24.10714285714286
+    },
+    {
+      "name": "Caldo de pollo casero Gallina Blanca",
+      "category": "Sopa y caldo",
+      "old_price": 1.9,
+      "new_price": 2.3,
+      "change": 21.052631578947366
+    },
+    {
+      "name": "Margarina Flora Original",
+      "category": "Mantequilla y margarina",
+      "old_price": 2.69,
+      "new_price": 3.19,
+      "change": 18.587360594795534
+    },
+    {
+      "name": "Cacao soluble cero ColaCao",
+      "category": "Cacao soluble y chocolate a la taza",
+      "old_price": 5.4,
+      "new_price": 4.4,
+      "change": -18.518518518518512
+    },
+    {
+      "name": "Bombones Ferrero Rocher",
+      "category": "Chocolate",
+      "old_price": 5.95,
+      "new_price": 6.95,
+      "change": 16.806722689075638
+    },
+    {
+      "name": "Gelatina selección de aves gato adulto Quartett",
+      "category": "Gato",
+      "old_price": 1.6,
+      "new_price": 1.85,
+      "change": 15.625
     }
   ],
   "annual_partial": true,
-  "week": -0.16567990924966125
+  "week": -0.09011794735071987
 }
