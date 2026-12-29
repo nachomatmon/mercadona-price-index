@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-28T17:44:42+01:00",
+  "captured_at": "2026-12-29T16:04:17+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -890,94 +890,102 @@
       "week": -0.0901,
       "monthly": -0.5031,
       "annual": -0.2814
+    },
+    {
+      "date": "2026-12-29T16:02:57+01:00",
+      "index": 99.7292,
+      "products": 3957,
+      "week": -0.0339,
+      "monthly": -0.4988,
+      "annual": -0.2708
     }
   ],
   "movers": [
     {
-      "name": "Barritas de avena y chocolate negro Crunchy Nature Valley",
-      "category": "Cereales",
-      "old_price": 1.95,
-      "new_price": 2.6,
-      "change": 33.33333333333335
+      "name": "Tónica original Schweppes",
+      "category": "Tónica y bitter",
+      "old_price": 1.5,
+      "new_price": 1.99,
+      "change": 32.666666666666664
     },
     {
-      "name": "Tomate rosa",
-      "category": "Verdura",
-      "old_price": 1.67,
-      "new_price": 1.22,
-      "change": -26.94610778443114
-    },
-    {
-      "name": "Bebida energética Vice Guava Monster Energy Ultra zero azúcar",
-      "category": "Isotónico y energético",
-      "old_price": 1.49,
-      "new_price": 1.89,
-      "change": 26.8456375838926
-    },
-    {
-      "name": "Agua mineral grande Viladrau",
-      "category": "Agua",
-      "old_price": 0.55,
-      "new_price": 0.69,
-      "change": 25.45454545454544
-    },
-    {
-      "name": "Agua mineral grande Viladrau",
-      "category": "Agua",
-      "old_price": 3.3,
-      "new_price": 4.14,
-      "change": 25.45454545454544
-    },
-    {
-      "name": "Turrón tres chocolates con trozos de galleta Hacendado",
+      "name": "Turrón de yema tostada Hacendado",
       "category": "Turrones",
-      "old_price": 2.0,
-      "new_price": 1.5,
-      "change": -25.0
+      "old_price": 2.5,
+      "new_price": 2.0,
+      "change": -19.999999999999996
     },
     {
-      "name": "Uva blanca sin semillas",
+      "name": "Tomate canario",
+      "category": "Verdura",
+      "old_price": 0.26,
+      "new_price": 0.31,
+      "change": 19.23076923076923
+    },
+    {
+      "name": "Perlas faciales Q10 Khanya concentrado reafirmante antiarrugas",
+      "category": "Cuidado e higiene facial",
+      "old_price": 1.5,
+      "new_price": 1.75,
+      "change": 16.666666666666675
+    },
+    {
+      "name": "Turrón duro de almendras Hacendado 0% azúcares añadidos",
+      "category": "Turrones",
+      "old_price": 2.9,
+      "new_price": 2.6,
+      "change": -10.344827586206895
+    },
+    {
+      "name": "Pera Ercolina",
       "category": "Fruta",
-      "old_price": 3.36,
-      "new_price": 2.55,
-      "change": -24.10714285714286
+      "old_price": 0.29,
+      "new_price": 0.26,
+      "change": -10.344827586206884
     },
     {
-      "name": "Caldo de pollo casero Gallina Blanca",
-      "category": "Sopa y caldo",
-      "old_price": 1.9,
-      "new_price": 2.3,
-      "change": 21.052631578947366
+      "name": "Mandarina",
+      "category": "Fruta",
+      "old_price": 0.37,
+      "new_price": 0.34,
+      "change": -8.108108108108103
     },
     {
-      "name": "Margarina Flora Original",
-      "category": "Mantequilla y margarina",
-      "old_price": 2.69,
-      "new_price": 3.19,
-      "change": 18.587360594795534
+      "name": "Kiwi verde",
+      "category": "Fruta",
+      "old_price": 0.4,
+      "new_price": 0.37,
+      "change": -7.500000000000007
     },
     {
-      "name": "Cacao soluble cero ColaCao",
-      "category": "Cacao soluble y chocolate a la taza",
-      "old_price": 5.4,
-      "new_price": 4.4,
-      "change": -18.518518518518512
+      "name": "Mango",
+      "category": "Fruta",
+      "old_price": 1.23,
+      "new_price": 1.14,
+      "change": -7.317073170731714
     },
     {
-      "name": "Bombones Ferrero Rocher",
-      "category": "Chocolate",
-      "old_price": 5.95,
-      "new_price": 6.95,
-      "change": 16.806722689075638
+      "name": "Tomate pera",
+      "category": "Verdura",
+      "old_price": 0.28,
+      "new_price": 0.3,
+      "change": 7.14285714285714
     },
     {
-      "name": "Gelatina selección de aves gato adulto Quartett",
-      "category": "Gato",
-      "old_price": 1.6,
-      "new_price": 1.85,
-      "change": 15.625
+      "name": "Hoja de laurel Hacendado",
+      "category": "Especias",
+      "old_price": 0.85,
+      "new_price": 0.9,
+      "change": 5.882352941176472
+    },
+    {
+      "name": "Harina integral de trigo Hacendado",
+      "category": "Harina y preparado repostería",
+      "old_price": 0.9,
+      "new_price": 0.95,
+      "change": 5.555555555555558
     }
   ],
   "annual_partial": true,
-  "week": -0.09011794735071987
+  "week": -0.033927979446374934
 }
