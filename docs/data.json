@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-29T16:04:17+01:00",
+  "captured_at": "2026-12-30T15:23:22+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -898,94 +898,102 @@
       "week": -0.0339,
       "monthly": -0.4988,
       "annual": -0.2708
+    },
+    {
+      "date": "2026-12-30T15:22:09+01:00",
+      "index": 99.7386,
+      "products": 3956,
+      "week": 0.0,
+      "monthly": -0.4876,
+      "annual": -0.2614
     }
   ],
   "movers": [
     {
-      "name": "Tónica original Schweppes",
-      "category": "Tónica y bitter",
-      "old_price": 1.5,
-      "new_price": 1.99,
-      "change": 32.666666666666664
+      "name": "Café molido mezcla Marcilla gran aroma",
+      "category": "Café molido y en grano",
+      "old_price": 3.5,
+      "new_price": 4.45,
+      "change": 27.142857142857157
     },
     {
-      "name": "Turrón de yema tostada Hacendado",
-      "category": "Turrones",
-      "old_price": 2.5,
-      "new_price": 2.0,
-      "change": -19.999999999999996
+      "name": "Café molido natural Marcilla gran aroma",
+      "category": "Café molido y en grano",
+      "old_price": 3.5,
+      "new_price": 4.45,
+      "change": 27.142857142857157
     },
     {
       "name": "Tomate canario",
       "category": "Verdura",
-      "old_price": 0.26,
-      "new_price": 0.31,
-      "change": 19.23076923076923
+      "old_price": 0.31,
+      "new_price": 0.37,
+      "change": 19.354838709677423
     },
     {
-      "name": "Perlas faciales Q10 Khanya concentrado reafirmante antiarrugas",
-      "category": "Cuidado e higiene facial",
-      "old_price": 1.5,
-      "new_price": 1.75,
-      "change": 16.666666666666675
-    },
-    {
-      "name": "Turrón duro de almendras Hacendado 0% azúcares añadidos",
-      "category": "Turrones",
-      "old_price": 2.9,
-      "new_price": 2.6,
-      "change": -10.344827586206895
-    },
-    {
-      "name": "Pera Ercolina",
+      "name": "Manzana Golden",
       "category": "Fruta",
-      "old_price": 0.29,
-      "new_price": 0.26,
-      "change": -10.344827586206884
+      "old_price": 0.42,
+      "new_price": 0.5,
+      "change": 19.047619047619047
     },
     {
-      "name": "Mandarina",
+      "name": "Manzana roja acidulce",
+      "category": "Fruta",
+      "old_price": 0.58,
+      "new_price": 0.67,
+      "change": 15.517241379310365
+    },
+    {
+      "name": "Uva blanca sin semillas",
+      "category": "Fruta",
+      "old_price": 2.55,
+      "new_price": 2.25,
+      "change": -11.764705882352933
+    },
+    {
+      "name": "Kiwi verde",
       "category": "Fruta",
       "old_price": 0.37,
       "new_price": 0.34,
       "change": -8.108108108108103
     },
     {
-      "name": "Kiwi verde",
+      "name": "Mandarina",
       "category": "Fruta",
-      "old_price": 0.4,
-      "new_price": 0.37,
-      "change": -7.500000000000007
+      "old_price": 0.34,
+      "new_price": 0.32,
+      "change": -5.882352941176472
     },
     {
-      "name": "Mango",
-      "category": "Fruta",
-      "old_price": 1.23,
-      "new_price": 1.14,
-      "change": -7.317073170731714
+      "name": "Champú Color Vive Elvive cabello teñido o con mechas",
+      "category": "Champú",
+      "old_price": 3.45,
+      "new_price": 3.65,
+      "change": 5.797101449275344
     },
     {
-      "name": "Tomate pera",
+      "name": "Batata",
       "category": "Verdura",
-      "old_price": 0.28,
-      "new_price": 0.3,
-      "change": 7.14285714285714
+      "old_price": 0.94,
+      "new_price": 0.99,
+      "change": 5.319148936170226
     },
     {
-      "name": "Hoja de laurel Hacendado",
-      "category": "Especias",
-      "old_price": 0.85,
-      "new_price": 0.9,
-      "change": 5.882352941176472
+      "name": "Tomate rosa",
+      "category": "Verdura",
+      "old_price": 1.17,
+      "new_price": 1.23,
+      "change": 5.128205128205132
     },
     {
-      "name": "Harina integral de trigo Hacendado",
-      "category": "Harina y preparado repostería",
-      "old_price": 0.9,
-      "new_price": 0.95,
-      "change": 5.555555555555558
+      "name": "Aguacate",
+      "category": "Fruta",
+      "old_price": 1.18,
+      "new_price": 1.12,
+      "change": -5.084745762711851
     }
   ],
   "annual_partial": true,
-  "week": -0.033927979446374934
+  "week": 0.0
 }
