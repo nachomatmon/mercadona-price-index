@@ -1,6 +1,6 @@
 {
   "base_date": "2026-09-10",
-  "captured_at": "2026-12-30T15:23:22+01:00",
+  "captured_at": "2026-12-31T15:36:32+01:00",
   "zone": "CP 08028 · almacén bcn1",
   "history": [
     {
@@ -906,94 +906,102 @@
       "week": 0.0,
       "monthly": -0.4876,
       "annual": -0.2614
+    },
+    {
+      "date": "2026-12-31T15:35:11+01:00",
+      "index": 99.7817,
+      "products": 3954,
+      "week": -0.0004,
+      "monthly": -0.499,
+      "annual": -0.2183
     }
   ],
   "movers": [
     {
-      "name": "Café molido mezcla Marcilla gran aroma",
-      "category": "Café molido y en grano",
-      "old_price": 3.5,
-      "new_price": 4.45,
-      "change": 27.142857142857157
+      "name": "Cerveza suave Xibeca Damm",
+      "category": "Cerveza",
+      "old_price": 1.3,
+      "new_price": 1.79,
+      "change": 37.69230769230769
     },
     {
-      "name": "Café molido natural Marcilla gran aroma",
-      "category": "Café molido y en grano",
-      "old_price": 3.5,
-      "new_price": 4.45,
-      "change": 27.142857142857157
+      "name": "Cerveza suave Xibeca Damm",
+      "category": "Cerveza",
+      "old_price": 7.8,
+      "new_price": 10.74,
+      "change": 37.69230769230769
     },
     {
-      "name": "Tomate canario",
-      "category": "Verdura",
-      "old_price": 0.31,
-      "new_price": 0.37,
-      "change": 19.354838709677423
+      "name": "Espuma cabello rizos definidos Pantene fijación 5",
+      "category": "Fijación cabello",
+      "old_price": 3.8,
+      "new_price": 5.0,
+      "change": 31.578947368421062
     },
     {
-      "name": "Manzana Golden",
+      "name": "Laca cabello ultra fuerte Pantene fijación 5",
+      "category": "Fijación cabello",
+      "old_price": 3.9,
+      "new_price": 5.1,
+      "change": 30.76923076923077
+    },
+    {
+      "name": "Vasos decoración Navidad Bosque Verde reutilizables",
+      "category": "Menaje y conservación de alimentos",
+      "old_price": 1.8,
+      "new_price": 1.25,
+      "change": -30.555555555555557
+    },
+    {
+      "name": "Cerveza sin gluten 0,0% sin alcohol Free Damm",
+      "category": "Cerveza sin alcohol",
+      "old_price": 0.69,
+      "new_price": 0.84,
+      "change": 21.739130434782616
+    },
+    {
+      "name": "Cerveza sin gluten 0,0% sin alcohol Free Damm",
+      "category": "Cerveza sin alcohol",
+      "old_price": 8.28,
+      "new_price": 9.96,
+      "change": 20.28985507246379
+    },
+    {
+      "name": "Lote infantil Digitron",
+      "category": "Perfume y colonia",
+      "old_price": 10.0,
+      "new_price": 8.0,
+      "change": -19.999999999999996
+    },
+    {
+      "name": "Lote infantil Granja",
+      "category": "Perfume y colonia",
+      "old_price": 11.0,
+      "new_price": 9.0,
+      "change": -18.181818181818176
+    },
+    {
+      "name": "Lima",
       "category": "Fruta",
-      "old_price": 0.42,
-      "new_price": 0.5,
-      "change": 19.047619047619047
-    },
-    {
-      "name": "Manzana roja acidulce",
-      "category": "Fruta",
-      "old_price": 0.58,
-      "new_price": 0.67,
-      "change": 15.517241379310365
-    },
-    {
-      "name": "Uva blanca sin semillas",
-      "category": "Fruta",
-      "old_price": 2.55,
-      "new_price": 2.25,
-      "change": -11.764705882352933
-    },
-    {
-      "name": "Kiwi verde",
-      "category": "Fruta",
-      "old_price": 0.37,
+      "old_price": 0.29,
       "new_price": 0.34,
-      "change": -8.108108108108103
+      "change": 17.24137931034484
     },
     {
-      "name": "Mandarina",
-      "category": "Fruta",
-      "old_price": 0.34,
-      "new_price": 0.32,
-      "change": -5.882352941176472
+      "name": "Bombones de chocolate con leche Lindor Lindt",
+      "category": "Chocolate",
+      "old_price": 6.8,
+      "new_price": 7.95,
+      "change": 16.91176470588236
     },
     {
-      "name": "Champú Color Vive Elvive cabello teñido o con mechas",
-      "category": "Champú",
-      "old_price": 3.45,
-      "new_price": 3.65,
-      "change": 5.797101449275344
-    },
-    {
-      "name": "Batata",
-      "category": "Verdura",
-      "old_price": 0.94,
-      "new_price": 0.99,
-      "change": 5.319148936170226
-    },
-    {
-      "name": "Tomate rosa",
-      "category": "Verdura",
-      "old_price": 1.17,
-      "new_price": 1.23,
-      "change": 5.128205128205132
-    },
-    {
-      "name": "Aguacate",
-      "category": "Fruta",
-      "old_price": 1.18,
-      "new_price": 1.12,
-      "change": -5.084745762711851
+      "name": "Cerveza Bohemia Estrella Damm reserva",
+      "category": "Cerveza",
+      "old_price": 7.14,
+      "new_price": 8.34,
+      "change": 16.806722689075638
     }
   ],
   "annual_partial": true,
-  "week": 0.0
+  "week": -0.0003956713553776581
 }
