@@ -1,10 +1,10 @@
-Índice Mercadona — 31/12/2026
+Índice Mercadona — 01/01/2027
 
-Índice: 99,78
-Variación 7 días: -0,00%
-Inflación mensual: -0,50%
-Inflación anual acumulada: -0,22%
+Índice: 99,79
+Variación 7 días: +0,01%
+Inflación mensual: +0,01%
+Inflación anual acumulada: +0,01%
 
-Cesta comparable: 3954 productos
+Cesta comparable: 3951 productos
 Zona: CP 08028 · almacén bcn1
 Metodología: cesta de peso igual por producto.
